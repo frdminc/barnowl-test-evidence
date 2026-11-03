@@ -1,8 +1,10 @@
-544af8e Merge branch 'pr200' into integ
-2ed269c Merge branch 'pr199' into integ
-badfcfd Merge branch 'pr198' into integ
-e1f42f2 Merge branch 'pr197' into integ
-726ee60 Merge branch 'pr195' into integ
-e3ccd8a Merge branch 'pr194' into integ
-43929ce Merge branch 'pr193' into integ
-53ad3f1 Merge branch 'pr192' into integ
+ed34a0d8 Merge fork/lazy-par
+4f68848b Merge fork/fix-boldify-closers
+18855d63 Merge fork/fix-basic-style-base
+d236bb9e Merge fork/fix-humanize-del
+f476db61 Merge fork/fix-header-newline
+4b74806a Merge fork/fix-humanize-invisible
+4f5f566f Merge fork/feature-wrap-long-lines
+81d7244f Merge fork/fix-header-escaping
+2009800d Merge fork/fix-wordwrap-columns
+23eb099e Merge fork/master-fixes
