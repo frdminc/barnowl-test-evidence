@@ -1,0 +1,23 @@
+### build wt-3-b2e290e: files under $HOME/zlog/people after injecting the 2 messages
+----- people/alice : 2 entries
+Class: message Instance: personal
+Time: Tue Nov  3 11:13:59 2026 Host: host.example.org
+From: test <alice>
+
+CC: alice tester
+hello, CC line repeats the sender alice
+
+Class: message Instance: personal
+Time: Tue Nov  3 11:13:59 2026 Host: host.example.org
+From: test <alice>
+
+CC: alice tester
+hello, CC line repeats the sender alice
+
+----- people/bob : 1 entries
+Class: message Instance: personal
+Time: Tue Nov  3 11:13:59 2026 Host: host.example.org
+From: test <bob>
+
+plain personal from bob
+

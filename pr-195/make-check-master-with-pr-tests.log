@@ -1,0 +1,1083 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+
+#   Failed test 'multiline: U+200B is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a​b'
+#     expected: 'a@b(\x{200b})b'
+
+#   Failed test 'humanize_short: U+200B is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a​b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2060 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁠b'
+#     expected: 'a@b(\x{2060})b'
+
+#   Failed test 'humanize_short: U+2060 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁠b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+FEFF is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a﻿b'
+#     expected: 'a@b(\x{feff})b'
+
+#   Failed test 'humanize_short: U+FEFF is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a﻿b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+202A is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‪b'
+#     expected: 'a@b(\x{202a})b'
+
+#   Failed test 'humanize_short: U+202A is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‪b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+202B is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‫b'
+#     expected: 'a@b(\x{202b})b'
+
+#   Failed test 'humanize_short: U+202B is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‫b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+202C is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‬b'
+#     expected: 'a@b(\x{202c})b'
+
+#   Failed test 'humanize_short: U+202C is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‬b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+202D is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‭b'
+#     expected: 'a@b(\x{202d})b'
+
+#   Failed test 'humanize_short: U+202D is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‭b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+202E is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‮b'
+#     expected: 'a@b(\x{202e})b'
+
+#   Failed test 'humanize_short: U+202E is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‮b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2066 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁦b'
+#     expected: 'a@b(\x{2066})b'
+
+#   Failed test 'humanize_short: U+2066 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁦b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2067 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁧b'
+#     expected: 'a@b(\x{2067})b'
+
+#   Failed test 'humanize_short: U+2067 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁧b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2068 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁨b'
+#     expected: 'a@b(\x{2068})b'
+
+#   Failed test 'humanize_short: U+2068 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁨b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2069 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁩b'
+#     expected: 'a@b(\x{2069})b'
+
+#   Failed test 'humanize_short: U+2069 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁩b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2061 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁡b'
+#     expected: 'a@b(\x{2061})b'
+
+#   Failed test 'humanize_short: U+2061 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁡b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2062 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁢b'
+#     expected: 'a@b(\x{2062})b'
+
+#   Failed test 'humanize_short: U+2062 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁢b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2063 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁣b'
+#     expected: 'a@b(\x{2063})b'
+
+#   Failed test 'humanize_short: U+2063 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁣b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+2064 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁤b'
+#     expected: 'a@b(\x{2064})b'
+
+#   Failed test 'humanize_short: U+2064 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁤b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+206A is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁪b'
+#     expected: 'a@b(\x{206a})b'
+
+#   Failed test 'humanize_short: U+206A is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁪b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+206B is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁫b'
+#     expected: 'a@b(\x{206b})b'
+
+#   Failed test 'humanize_short: U+206B is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁫b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+206C is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁬b'
+#     expected: 'a@b(\x{206c})b'
+
+#   Failed test 'humanize_short: U+206C is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁬b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+206D is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁭b'
+#     expected: 'a@b(\x{206d})b'
+
+#   Failed test 'humanize_short: U+206D is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁭b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+206E is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁮b'
+#     expected: 'a@b(\x{206e})b'
+
+#   Failed test 'humanize_short: U+206E is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁮b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+206F is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁯b'
+#     expected: 'a@b(\x{206f})b'
+
+#   Failed test 'humanize_short: U+206F is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁯b'
+#     expected: 'a?b'
+
+#   Failed test 'humanize_short: U+E0000 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀀b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+E0001 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀁b'
+#     expected: 'a@b(\x{e0001})b'
+
+#   Failed test 'humanize_short: U+E0001 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀁b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+E0020 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀠b'
+#     expected: 'a@b(\x{e0020})b'
+
+#   Failed test 'humanize_short: U+E0020 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀠b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+E0041 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁁b'
+#     expected: 'a@b(\x{e0041})b'
+
+#   Failed test 'humanize_short: U+E0041 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁁b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+E0067 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁧b'
+#     expected: 'a@b(\x{e0067})b'
+
+#   Failed test 'humanize_short: U+E0067 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁧b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+E007E is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁾b'
+#     expected: 'a@b(\x{e007e})b'
+
+#   Failed test 'humanize_short: U+E007E is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁾b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: U+E007F is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁿b'
+#     expected: 'a@b(\x{e007f})b'
+
+#   Failed test 'humanize_short: U+E007F is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁿b'
+#     expected: 'a?b'
+
+#   Failed test 'multiline: a reversing override cannot hide in text'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 109.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'evil‮gnp.exe'
+#     expected: 'evil@b(\x{202e})gnp.exe'
+
+#   Failed test 'multiline: isolates and embeddings in a row'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 112.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '⁦a⁩‭b‬'
+#     expected: '@b(\x{2066})a@b(\x{2069})@b(\x{202d})b@b(\x{202c})'
+
+#   Failed test 'multiline: a zero-width space inside a word'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 115.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'ad​min'
+#     expected: 'ad@b(\x{200b})min'
+
+#   Failed test 'multiline: a byte order mark at the start'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 118.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '﻿hello'
+#     expected: '@b(\x{feff})hello'
+
+#   Failed test 'multiline: ASCII smuggled in tag characters'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 123.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'x󠁲󠁵󠁮y'
+#     expected: 'x@b(\x{e0072})@b(\x{e0075})@b(\x{e006e})y'
+
+#   Failed test 'multiline: tag characters are hidden after an emoji too'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 126.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁲󠁵󠁮󠁿'
+#     expected: '🏴@b(\x{e0072})@b(\x{e0075})@b(\x{e006e})@b(\x{e007f})'
+
+#   Failed test 'multiline: a flag without its cancel tag is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 130.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁧󠁢󠁥󠁮󠁧'
+#     expected: '🏴@b(\x{e0067})@b(\x{e0062})@b(\x{e0065})@b(\x{e006e})@b(\x{e0067})'
+
+#   Failed test 'multiline: tag characters after a flag are shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 133.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁧󠁢󠁥󠁮󠁧󠁿󠁁'
+#     expected: '🏴󠁧󠁢󠁥󠁮󠁧󠁿@b(\x{e0041})'
+
+#   Failed test 'multiline: a subdivision other than England, Scotland and Wales is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 137.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁧󠁢󠁵󠁳󠁿'
+#     expected: '🏴@b(\x{e0067})@b(\x{e0062})@b(\x{e0075})@b(\x{e0073})@b(\x{e007f})'
+
+#   Failed test 'humanize_short: tag characters'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 140.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'x󠁲󠁵󠁮y'
+#     expected: 'x???y'
+
+#   Failed test 'multiline: unchanged: 63 61 66 e9 '
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 147.
+#          got: 'caf@b(\x{e9})'
+#     expected: 'caf�'
+
+#   Failed test 'multiline: unchanged: 6e 61 ef 76 65 20 f1 '
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 147.
+#          got: 'na@b(\x{ef})ve @b(\x{f1})'
+#     expected: 'na�ve �'
+
+#   Failed test 'multiline: unchanged: 61 a0 62 '
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 147.
+#          got: 'a@b(\x{a0})b'
+#     expected: 'a�b'
+
+#   Failed test 'multiline: unchanged: 63 6f ad 6f 70 65 72 61 74 65 '
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 147.
+#          got: 'co@b(\x{ad})operate'
+#     expected: 'co�operate'
+
+#   Failed test 'multiline: a non-joiner is kept next to an override'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 152.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'می‌خ‮x‍'
+#     expected: 'می‌خ@b(\x{202e})x‍'
+
+#   Failed test 'oneline: U+200B is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a​b'
+#     expected: 'a@b(\x{200b})b'
+
+#   Failed test 'humanize_short: U+200B is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a​b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2060 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁠b'
+#     expected: 'a@b(\x{2060})b'
+
+#   Failed test 'humanize_short: U+2060 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁠b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+FEFF is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a﻿b'
+#     expected: 'a@b(\x{feff})b'
+
+#   Failed test 'humanize_short: U+FEFF is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a﻿b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+202A is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‪b'
+#     expected: 'a@b(\x{202a})b'
+
+#   Failed test 'humanize_short: U+202A is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‪b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+202B is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‫b'
+#     expected: 'a@b(\x{202b})b'
+
+#   Failed test 'humanize_short: U+202B is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‫b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+202C is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‬b'
+#     expected: 'a@b(\x{202c})b'
+
+#   Failed test 'humanize_short: U+202C is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‬b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+202D is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‭b'
+#     expected: 'a@b(\x{202d})b'
+
+#   Failed test 'humanize_short: U+202D is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‭b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+202E is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‮b'
+#     expected: 'a@b(\x{202e})b'
+
+#   Failed test 'humanize_short: U+202E is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‮b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2066 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁦b'
+#     expected: 'a@b(\x{2066})b'
+
+#   Failed test 'humanize_short: U+2066 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁦b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2067 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁧b'
+#     expected: 'a@b(\x{2067})b'
+
+#   Failed test 'humanize_short: U+2067 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁧b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2068 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁨b'
+#     expected: 'a@b(\x{2068})b'
+
+#   Failed test 'humanize_short: U+2068 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁨b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2069 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁩b'
+#     expected: 'a@b(\x{2069})b'
+
+#   Failed test 'humanize_short: U+2069 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁩b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2061 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁡b'
+#     expected: 'a@b(\x{2061})b'
+
+#   Failed test 'humanize_short: U+2061 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁡b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2062 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁢b'
+#     expected: 'a@b(\x{2062})b'
+
+#   Failed test 'humanize_short: U+2062 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁢b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2063 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁣b'
+#     expected: 'a@b(\x{2063})b'
+
+#   Failed test 'humanize_short: U+2063 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁣b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+2064 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁤b'
+#     expected: 'a@b(\x{2064})b'
+
+#   Failed test 'humanize_short: U+2064 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁤b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+206A is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁪b'
+#     expected: 'a@b(\x{206a})b'
+
+#   Failed test 'humanize_short: U+206A is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁪b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+206B is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁫b'
+#     expected: 'a@b(\x{206b})b'
+
+#   Failed test 'humanize_short: U+206B is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁫b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+206C is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁬b'
+#     expected: 'a@b(\x{206c})b'
+
+#   Failed test 'humanize_short: U+206C is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁬b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+206D is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁭b'
+#     expected: 'a@b(\x{206d})b'
+
+#   Failed test 'humanize_short: U+206D is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁭b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+206E is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁮b'
+#     expected: 'a@b(\x{206e})b'
+
+#   Failed test 'humanize_short: U+206E is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁮b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+206F is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁯b'
+#     expected: 'a@b(\x{206f})b'
+
+#   Failed test 'humanize_short: U+206F is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a⁯b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E0000 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀀b'
+#     expected: 'a@b(\x{e0000})b'
+
+#   Failed test 'humanize_short: U+E0000 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀀b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E0001 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀁b'
+#     expected: 'a@b(\x{e0001})b'
+
+#   Failed test 'humanize_short: U+E0001 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀁b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E0020 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀠b'
+#     expected: 'a@b(\x{e0020})b'
+
+#   Failed test 'humanize_short: U+E0020 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠀠b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E0041 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁁b'
+#     expected: 'a@b(\x{e0041})b'
+
+#   Failed test 'humanize_short: U+E0041 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁁b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E0067 is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁧b'
+#     expected: 'a@b(\x{e0067})b'
+
+#   Failed test 'humanize_short: U+E0067 is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁧b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E007E is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁾b'
+#     expected: 'a@b(\x{e007e})b'
+
+#   Failed test 'humanize_short: U+E007E is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁾b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: U+E007F is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 102.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁿b'
+#     expected: 'a@b(\x{e007f})b'
+
+#   Failed test 'humanize_short: U+E007F is replaced'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 104.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a󠁿b'
+#     expected: 'a?b'
+
+#   Failed test 'oneline: a reversing override cannot hide in text'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 109.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'evil‮gnp.exe'
+#     expected: 'evil@b(\x{202e})gnp.exe'
+
+#   Failed test 'oneline: isolates and embeddings in a row'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 112.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '⁦a⁩‭b‬'
+#     expected: '@b(\x{2066})a@b(\x{2069})@b(\x{202d})b@b(\x{202c})'
+
+#   Failed test 'oneline: a zero-width space inside a word'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 115.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'ad​min'
+#     expected: 'ad@b(\x{200b})min'
+
+#   Failed test 'oneline: a byte order mark at the start'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 118.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '﻿hello'
+#     expected: '@b(\x{feff})hello'
+
+#   Failed test 'oneline: ASCII smuggled in tag characters'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 123.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'x󠁲󠁵󠁮y'
+#     expected: 'x@b(\x{e0072})@b(\x{e0075})@b(\x{e006e})y'
+
+#   Failed test 'oneline: tag characters are hidden after an emoji too'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 126.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁲󠁵󠁮󠁿'
+#     expected: '🏴@b(\x{e0072})@b(\x{e0075})@b(\x{e006e})@b(\x{e007f})'
+
+#   Failed test 'oneline: a flag without its cancel tag is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 130.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁧󠁢󠁥󠁮󠁧'
+#     expected: '🏴@b(\x{e0067})@b(\x{e0062})@b(\x{e0065})@b(\x{e006e})@b(\x{e0067})'
+
+#   Failed test 'oneline: tag characters after a flag are shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 133.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁧󠁢󠁥󠁮󠁧󠁿󠁁'
+#     expected: '🏴󠁧󠁢󠁥󠁮󠁧󠁿@b(\x{e0041})'
+
+#   Failed test 'oneline: a subdivision other than England, Scotland and Wales is shown'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 137.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '🏴󠁧󠁢󠁵󠁳󠁿'
+#     expected: '🏴@b(\x{e0067})@b(\x{e0062})@b(\x{e0075})@b(\x{e0073})@b(\x{e007f})'
+
+#   Failed test 'humanize_short: tag characters'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 140.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'x󠁲󠁵󠁮y'
+#     expected: 'x???y'
+
+#   Failed test 'oneline: a non-joiner is kept next to an override'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 152.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'می‌خ‮x‍'
+#     expected: 'می‌خ@b(\x{202e})x‍'
+
+#   Failed test 'only the character is shown, not the spaces next to it, oneline=0'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 183.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a ‮ b
+#  c'
+#     expected: 'a @b(\x{202e}) b
+#  c'
+
+#   Failed test 'only the character is shown, not the spaces next to it, oneline=1'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 183.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a ‮ b@b(^J) c'
+#     expected: 'a @b(\x{202e}) b@b(^J) c'
+
+#   Failed test 'humanize_short keeps spaces, shows a newline and a hidden character as ?'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 186.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a b?​ c'
+#     expected: 'a b?? c'
+
+#   Failed test 'bytes: humanize result is characters, oneline=0'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 193.
+
+#   Failed test 'bytes: handled as Latin-1, oneline=0'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 194.
+#          got: 'caf@b(\x{e9}) @b(\x{a0})@b(\x{85})'
+#     expected: 'caf� �@b(\x{85})'
+
+#   Failed test 'bytes: humanize result is characters, oneline=1'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 193.
+
+#   Failed test 'bytes: handled as Latin-1, oneline=1'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 194.
+#          got: 'caf� ��'
+#     expected: 'caf� �@b(\x{85})'
+
+#   Failed test 'bytes: humanize_short result is characters'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 196.
+
+#   Failed test 'bytes: humanize_short as Latin-1'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 197.
+#          got: 'caf�'
+#     expected: 'caf�?'
+
+#   Failed test 'each one is marked'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 200.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '​​x‮'
+#     expected: '@b(\x{200b})@b(\x{200b})x@b(\x{202e})'
+
+#   Failed test 'highlighted when colorztext is on'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 203.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'a‮b'
+#     expected: 'a@b(@color(cyan)\x{202e})b'
+
+#   Failed test 'format_message shows invisible characters in every field'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 219.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: 'message / ‮gnp.exe / al​ice  12:00  (z󠁁)
+#     hi⁦'
+#     expected: 'message / \x{202e}gnp.exe / al\x{200b}ice  12:00  (z\x{e0041})
+#     hi\x{2066}'
+
+#   Failed test 'oneline replaces them with ?'
+#   at ./wt-mt195/t/BarnOwl_Style_Humanize.t line 222.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 125.
+#          got: '< message       ‮gnp.exe    al​ice       hi⁦'
+#     expected: '< message       ?gnp.exe    al?ice       hi?'
+# Looks like you failed 154 tests of 324.
+t/BarnOwl_Style_Humanize.t .. 
+not ok 1 - multiline: U+200B is shown
+not ok 2 - humanize_short: U+200B is replaced
+not ok 3 - multiline: U+2060 is shown
+not ok 4 - humanize_short: U+2060 is replaced
+not ok 5 - multiline: U+FEFF is shown
+not ok 6 - humanize_short: U+FEFF is replaced
+not ok 7 - multiline: U+202A is shown
+not ok 8 - humanize_short: U+202A is replaced
+not ok 9 - multiline: U+202B is shown
+not ok 10 - humanize_short: U+202B is replaced
+not ok 11 - multiline: U+202C is shown
+not ok 12 - humanize_short: U+202C is replaced
+not ok 13 - multiline: U+202D is shown
+not ok 14 - humanize_short: U+202D is replaced
+not ok 15 - multiline: U+202E is shown
+not ok 16 - humanize_short: U+202E is replaced
+not ok 17 - multiline: U+2066 is shown
+not ok 18 - humanize_short: U+2066 is replaced
+not ok 19 - multiline: U+2067 is shown
+not ok 20 - humanize_short: U+2067 is replaced
+not ok 21 - multiline: U+2068 is shown
+not ok 22 - humanize_short: U+2068 is replaced
+not ok 23 - multiline: U+2069 is shown
+not ok 24 - humanize_short: U+2069 is replaced
+not ok 25 - multiline: U+2061 is shown
+not ok 26 - humanize_short: U+2061 is replaced
+not ok 27 - multiline: U+2062 is shown
+not ok 28 - humanize_short: U+2062 is replaced
+not ok 29 - multiline: U+2063 is shown
+not ok 30 - humanize_short: U+2063 is replaced
+not ok 31 - multiline: U+2064 is shown
+not ok 32 - humanize_short: U+2064 is replaced
+not ok 33 - multiline: U+206A is shown
+not ok 34 - humanize_short: U+206A is replaced
+not ok 35 - multiline: U+206B is shown
+not ok 36 - humanize_short: U+206B is replaced
+not ok 37 - multiline: U+206C is shown
+not ok 38 - humanize_short: U+206C is replaced
+not ok 39 - multiline: U+206D is shown
+not ok 40 - humanize_short: U+206D is replaced
+not ok 41 - multiline: U+206E is shown
+not ok 42 - humanize_short: U+206E is replaced
+not ok 43 - multiline: U+206F is shown
+not ok 44 - humanize_short: U+206F is replaced
+not ok 46 - humanize_short: U+E0000 is replaced
+not ok 47 - multiline: U+E0001 is shown
+not ok 48 - humanize_short: U+E0001 is replaced
+not ok 49 - multiline: U+E0020 is shown
+not ok 50 - humanize_short: U+E0020 is replaced
+not ok 51 - multiline: U+E0041 is shown
+not ok 52 - humanize_short: U+E0041 is replaced
+not ok 53 - multiline: U+E0067 is shown
+not ok 54 - humanize_short: U+E0067 is replaced
+not ok 55 - multiline: U+E007E is shown
+not ok 56 - humanize_short: U+E007E is replaced
+not ok 57 - multiline: U+E007F is shown
+not ok 58 - humanize_short: U+E007F is replaced
+not ok 59 - multiline: a reversing override cannot hide in text
+not ok 60 - multiline: isolates and embeddings in a row
+not ok 61 - multiline: a zero-width space inside a word
+not ok 62 - multiline: a byte order mark at the start
+not ok 63 - multiline: ASCII smuggled in tag characters
+not ok 64 - multiline: tag characters are hidden after an emoji too
+not ok 65 - multiline: a flag without its cancel tag is shown
+not ok 66 - multiline: tag characters after a flag are shown
+not ok 67 - multiline: a subdivision other than England, Scotland and Wales is shown
+not ok 68 - humanize_short: tag characters
+not ok 70 - multiline: unchanged: 63 61 66 e9 
+not ok 72 - multiline: unchanged: 6e 61 ef 76 65 20 f1 
+not ok 86 - multiline: unchanged: 61 a0 62 
+not ok 102 - multiline: unchanged: 63 6f ad 6f 70 65 72 61 74 65 
+not ok 146 - multiline: a non-joiner is kept next to an override
+not ok 147 - oneline: U+200B is shown
+not ok 148 - humanize_short: U+200B is replaced
+not ok 149 - oneline: U+2060 is shown
+not ok 150 - humanize_short: U+2060 is replaced
+not ok 151 - oneline: U+FEFF is shown
+not ok 152 - humanize_short: U+FEFF is replaced
+not ok 153 - oneline: U+202A is shown
+not ok 154 - humanize_short: U+202A is replaced
+not ok 155 - oneline: U+202B is shown
+not ok 156 - humanize_short: U+202B is replaced
+not ok 157 - oneline: U+202C is shown
+not ok 158 - humanize_short: U+202C is replaced
+not ok 159 - oneline: U+202D is shown
+not ok 160 - humanize_short: U+202D is replaced
+not ok 161 - oneline: U+202E is shown
+not ok 162 - humanize_short: U+202E is replaced
+not ok 163 - oneline: U+2066 is shown
+not ok 164 - humanize_short: U+2066 is replaced
+not ok 165 - oneline: U+2067 is shown
+not ok 166 - humanize_short: U+2067 is replaced
+not ok 167 - oneline: U+2068 is shown
+not ok 168 - humanize_short: U+2068 is replaced
+not ok 169 - oneline: U+2069 is shown
+not ok 170 - humanize_short: U+2069 is replaced
+not ok 171 - oneline: U+2061 is shown
+not ok 172 - humanize_short: U+2061 is replaced
+not ok 173 - oneline: U+2062 is shown
+not ok 174 - humanize_short: U+2062 is replaced
+not ok 175 - oneline: U+2063 is shown
+not ok 176 - humanize_short: U+2063 is replaced
+not ok 177 - oneline: U+2064 is shown
+not ok 178 - humanize_short: U+2064 is replaced
+not ok 179 - oneline: U+206A is shown
+not ok 180 - humanize_short: U+206A is replaced
+not ok 181 - oneline: U+206B is shown
+not ok 182 - humanize_short: U+206B is replaced
+not ok 183 - oneline: U+206C is shown
+not ok 184 - humanize_short: U+206C is replaced
+not ok 185 - oneline: U+206D is shown
+not ok 186 - humanize_short: U+206D is replaced
+not ok 187 - oneline: U+206E is shown
+not ok 188 - humanize_short: U+206E is replaced
+not ok 189 - oneline: U+206F is shown
+not ok 190 - humanize_short: U+206F is replaced
+not ok 191 - oneline: U+E0000 is shown
+not ok 192 - humanize_short: U+E0000 is replaced
+not ok 193 - oneline: U+E0001 is shown
+not ok 194 - humanize_short: U+E0001 is replaced
+not ok 195 - oneline: U+E0020 is shown
+not ok 196 - humanize_short: U+E0020 is replaced
+not ok 197 - oneline: U+E0041 is shown
+not ok 198 - humanize_short: U+E0041 is replaced
+not ok 199 - oneline: U+E0067 is shown
+not ok 200 - humanize_short: U+E0067 is replaced
+not ok 201 - oneline: U+E007E is shown
+not ok 202 - humanize_short: U+E007E is replaced
+not ok 203 - oneline: U+E007F is shown
+not ok 204 - humanize_short: U+E007F is replaced
+not ok 205 - oneline: a reversing override cannot hide in text
+not ok 206 - oneline: isolates and embeddings in a row
+not ok 207 - oneline: a zero-width space inside a word
+not ok 208 - oneline: a byte order mark at the start
+not ok 209 - oneline: ASCII smuggled in tag characters
+not ok 210 - oneline: tag characters are hidden after an emoji too
+not ok 211 - oneline: a flag without its cancel tag is shown
+not ok 212 - oneline: tag characters after a flag are shown
+not ok 213 - oneline: a subdivision other than England, Scotland and Wales is shown
+not ok 214 - humanize_short: tag characters
+not ok 292 - oneline: a non-joiner is kept next to an override
+not ok 308 - only the character is shown, not the spaces next to it, oneline=0
+not ok 311 - only the character is shown, not the spaces next to it, oneline=1
+not ok 312 - humanize_short keeps spaces, shows a newline and a hidden character as ?
+not ok 313 - bytes: humanize result is characters, oneline=0
+not ok 314 - bytes: handled as Latin-1, oneline=0
+not ok 315 - bytes: humanize result is characters, oneline=1
+not ok 316 - bytes: handled as Latin-1, oneline=1
+not ok 317 - bytes: humanize_short result is characters
+not ok 318 - bytes: humanize_short as Latin-1
+not ok 319 - each one is marked
+not ok 320 - highlighted when colorztext is on
+not ok 321 - format_message shows invisible characters in every field
+not ok 322 - oneline replaces them with ?
+Failed 154/324 subtests 
+t/completion.t .............. ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/BarnOwl_Style_Humanize.t (Wstat: 0 Tests: 324 Failed: 154)
+  Failed tests:  1-44, 46-68, 70, 72, 86, 102, 146-214, 292
+                308, 311-322
+Files=6, Tests=856,  0 wallclock secs ( 0.03 usr  0.01 sys +  0.36 cusr  0.08 csys =  0.48 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

@@ -1,0 +1,849 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob): draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob): outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) PING) [-i x)>}]] from bob) post'
+#     expected: 'pre) PING [-i x)>}]] from bob post)'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob): bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob)'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob): outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [PING) [-i x)>}]] from bob)] post'
+#     expected: 'pre [PING [-i x)>}]] from bob] post'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) PING) [-i x)>}]] from bob) post'
+#     expected: 'pre) PING [-i x)>}]] from bob post)'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob)'
+
+#   Failed test 'colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [PING) [-i x)>}]] from bob)] post'
+#     expected: 'pre [PING [-i x)>}]] from bob] post'
+
+#   Failed test 'colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'a) b c d e)'
+#     expected: 'a b c d e'
+
+#   Failed test 'colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) a) b c d e) post'
+#     expected: 'pre) a b c d e post)'
+
+#   Failed test 'colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'a) b c d e)'
+#     expected: 'a b c d e)'
+
+#   Failed test 'colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [a) b c d e)] post'
+#     expected: 'pre [a b c d e] post'
+
+#   Failed test 'colorztext on: )>}]\n@b(two\nlines)\n: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]
+# two
+# lines)
+# '
+#     expected: ')>}]
+# two
+# lines
+# '
+
+#   Failed test 'colorztext on: )>}]\n@b(two\nlines)\n: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]
+# two
+# lines)
+#  post'
+#     expected: 'pre) )>}]
+# two
+# lines
+#  post)'
+
+#   Failed test 'colorztext on: )>}]\n@b(two\nlines)\n: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]
+# two
+# lines)
+# '
+#     expected: ')>}]
+# two
+# lines
+# )'
+
+#   Failed test 'colorztext on: )>}]\n@b(two\nlines)\n: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]
+# two
+# lines)
+# ] post'
+#     expected: 'pre [)>}]
+# two
+# lines
+# ] post'
+
+#   Failed test 'colorztext on: @color(red)x)>}]: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')x)>}]'
+#     expected: 'x)>}]'
+
+#   Failed test 'colorztext on: @color(red)x)>}]: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )x)>}] post'
+#     expected: 'pre) x)>}] post)'
+
+#   Failed test 'colorztext on: @color(red)x)>}]: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')x)>}]'
+#     expected: 'x)>}])'
+
+#   Failed test 'colorztext on: @color(red)x)>}]: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)x)>}]] post'
+#     expected: 'pre [x)>}]] post'
+
+#   Failed test 'colorztext on: )>}]@color(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}] post'
+#     expected: 'pre) )>}] post)'
+
+#   Failed test 'colorztext on: )>}]@color(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]'
+#     expected: ')>}])'
+
+#   Failed test 'colorztext on: )>}]@b{@color{: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}])'
+#     expected: ')>}]'
+
+#   Failed test 'colorztext on: )>}]@b{@color{: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]) post)'
+#     expected: 'pre) )>}] post)'
+
+#   Failed test 'colorztext on: )>}]@b{@color{: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]))'
+#     expected: ')>}])'
+
+#   Failed test 'colorztext on: )>}]@b{@color{: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}])] post'
+#     expected: 'pre [)>}]] post'
+
+#   Failed test 'colorztext on: )>}]@color(red: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]'
+#     expected: ')>}]red'
+
+#   Failed test 'colorztext on: )>}]@color(red: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}] post'
+#     expected: 'pre) )>}]red post)'
+
+#   Failed test 'colorztext on: )>}]@color(red: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]'
+#     expected: ')>}]red)'
+
+#   Failed test 'colorztext on: )>}]@color(red: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]] post'
+#     expected: 'pre [)>}]red] post'
+
+#   Failed test 'colorztext on: )>}]@i[@color<x@@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]x@)'
+#     expected: ')>}]x@'
+
+#   Failed test 'colorztext on: )>}]@i[@color<x@@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]x@) post)'
+#     expected: 'pre) )>}]x@ post)'
+
+#   Failed test 'colorztext on: )>}]@i[@color<x@@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]x@))'
+#     expected: ')>}]x@)'
+
+#   Failed test 'colorztext on: )>}]@i[@color<x@@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]x@) post'
+#     expected: 'pre [)>}]x@] post'
+
+#   Failed test 'colorztext on: )>}]@i{unclosed: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]unclosed)'
+#     expected: ')>}]unclosed'
+
+#   Failed test 'colorztext on: )>}]@i{unclosed: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]unclosed) post)'
+#     expected: 'pre) )>}]unclosed post)'
+
+#   Failed test 'colorztext on: )>}]@i{unclosed: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]unclosed))'
+#     expected: ')>}]unclosed)'
+
+#   Failed test 'colorztext on: )>}]@i{unclosed: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]unclosed)] post'
+#     expected: 'pre [)>}]unclosed] post'
+
+#   Failed test 'colorztext on: )>}]@b(@b(@b(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}] post'
+#     expected: 'pre) )>}] post)'
+
+#   Failed test 'colorztext on: )>}]@b(@b(@b(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]'
+#     expected: ')>}])'
+
+#   Failed test 'colorztext on: }>)]@b(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) }>)] post'
+#     expected: 'pre) }>)] post)'
+
+#   Failed test 'colorztext on: }>)]@b(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: '}>)]'
+#     expected: '}>)])'
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'x)>}]'
+#     expected: 'x>}]'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) x)>}] post'
+#     expected: 'pre) x>}] post)'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'x)>}]'
+#     expected: 'x>}])'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [x)>}]] post'
+#     expected: 'pre [x>}]] post'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'x)>}]'
+#     expected: 'x>}]'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) x)>}] post'
+#     expected: 'pre) x>}] post)'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'x)>}]'
+#     expected: 'x>}])'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [x)>}]] post'
+#     expected: 'pre [x>}]] post'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'x)>}]'
+#     expected: 'x>}]'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) x)>}] post'
+#     expected: 'pre) x>}] post)'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'x)>}]'
+#     expected: 'x>}])'
+
+#   Failed test 'colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [x)>}]] post'
+#     expected: 'pre [x>}]] post'
+
+#   Failed test 'colorztext on: @((()>}]: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: '(()>}]'
+#     expected: '((>}]'
+
+#   Failed test 'colorztext on: @((()>}]: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) (()>}] post'
+#     expected: 'pre) ((>}] post)'
+
+#   Failed test 'colorztext on: @((()>}]: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: '(()>}]'
+#     expected: '((>}])'
+
+#   Failed test 'colorztext on: @((()>}]: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [(()>}]] post'
+#     expected: 'pre [((>}]] post'
+
+#   Failed test 'colorztext on: @b[)]@b[>]@b[}]@b[]]: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: '))]>}]'
+#     expected: ')>}]'
+
+#   Failed test 'colorztext on: @b[)]@b[>]@b[}]@b[]]: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) ))]>}] post)'
+#     expected: 'pre) )>}] post)'
+
+#   Failed test 'colorztext on: @b[)]@b[>]@b[}]@b[]]: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: '))]>}])'
+#     expected: ')>}])'
+
+#   Failed test 'colorztext on: @b[)]@b[>]@b[}]@b[]]: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [))]>}] post'
+#     expected: 'pre [)>}]] post'
+
+#   Failed test 'colorztext on: too deeply nested markup is left plain'
+#   at ./wt-mt199/t/style-boldify.t line 90.
+#          got: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)@b[)]@b(>}])'
+#     expected: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)>}]'
+
+#   Failed test 'colorztext on: too deeply nested markup is left plain'
+#   at ./wt-mt199/t/style-boldify.t line 90.
+#          got: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)@b[)]@b(>}])'
+#     expected: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)>}]'
+
+#   Failed test 'colorztext on: too deeply nested markup is left plain'
+#   at ./wt-mt199/t/style-boldify.t line 90.
+#          got: '@b(@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[x)@b[)]@b(>}]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]])'
+#     expected: '@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[x)>}]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob): draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob): outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) PING) [-i x)>}]] from bob) post'
+#     expected: 'pre) PING [-i x)>}]] from bob post)'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob): bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob)'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob): outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [PING) [-i x)>}]] from bob)] post'
+#     expected: 'pre [PING [-i x)>}]] from bob] post'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) PING) [-i x)>}]] from bob) post'
+#     expected: 'pre) PING [-i x)>}]] from bob post)'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob)'
+
+#   Failed test 'colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [PING) [-i x)>}]] from bob)] post'
+#     expected: 'pre [PING [-i x)>}]] from bob] post'
+
+#   Failed test 'colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'a) b c d e)'
+#     expected: 'a b c d e'
+
+#   Failed test 'colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) a) b c d e) post'
+#     expected: 'pre) a b c d e post)'
+
+#   Failed test 'colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'a) b c d e)'
+#     expected: 'a b c d e)'
+
+#   Failed test 'colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [a) b c d e)] post'
+#     expected: 'pre [a b c d e] post'
+
+#   Failed test 'colorztext off: )>}]\n@b(two\nlines)\n: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]
+# two
+# lines)
+# '
+#     expected: ')>}]
+# two
+# lines
+# '
+
+#   Failed test 'colorztext off: )>}]\n@b(two\nlines)\n: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]
+# two
+# lines)
+#  post'
+#     expected: 'pre) )>}]
+# two
+# lines
+#  post)'
+
+#   Failed test 'colorztext off: )>}]\n@b(two\nlines)\n: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]
+# two
+# lines)
+# '
+#     expected: ')>}]
+# two
+# lines
+# )'
+
+#   Failed test 'colorztext off: )>}]\n@b(two\nlines)\n: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]
+# two
+# lines)
+# ] post'
+#     expected: 'pre [)>}]
+# two
+# lines
+# ] post'
+
+#   Failed test 'colorztext off: )>}]@b{@color{: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]@color{)'
+#     expected: ')>}]@color{'
+
+#   Failed test 'colorztext off: )>}]@b{@color{: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]@color{) post)'
+#     expected: 'pre) )>}]@color{ post)'
+
+#   Failed test 'colorztext off: )>}]@b{@color{: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]@color{))'
+#     expected: ')>}]@color{)'
+
+#   Failed test 'colorztext off: )>}]@b{@color{: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]@color{)] post'
+#     expected: 'pre [)>}]@color{] post'
+
+#   Failed test 'colorztext off: )>}]@i[@color<x@@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]@color<x@)'
+#     expected: ')>}]@color<x@'
+
+#   Failed test 'colorztext off: )>}]@i[@color<x@@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]@color<x@) post)'
+#     expected: 'pre) )>}]@color<x@ post)'
+
+#   Failed test 'colorztext off: )>}]@i[@color<x@@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]@color<x@))'
+#     expected: ')>}]@color<x@)'
+
+#   Failed test 'colorztext off: )>}]@i[@color<x@@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]@color<x@) post'
+#     expected: 'pre [)>}]@color<x@] post'
+
+#   Failed test 'colorztext off: )>}]@i{unclosed: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: ')>}]unclosed)'
+#     expected: ')>}]unclosed'
+
+#   Failed test 'colorztext off: )>}]@i{unclosed: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}]unclosed) post)'
+#     expected: 'pre) )>}]unclosed post)'
+
+#   Failed test 'colorztext off: )>}]@i{unclosed: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]unclosed))'
+#     expected: ')>}]unclosed)'
+
+#   Failed test 'colorztext off: )>}]@i{unclosed: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [)>}]unclosed)] post'
+#     expected: 'pre [)>}]unclosed] post'
+
+#   Failed test 'colorztext off: )>}]@b(@b(@b(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) )>}] post'
+#     expected: 'pre) )>}] post)'
+
+#   Failed test 'colorztext off: )>}]@b(@b(@b(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: ')>}]'
+#     expected: ')>}])'
+
+#   Failed test 'colorztext off: }>)]@b(: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) }>)] post'
+#     expected: 'pre) }>)] post)'
+
+#   Failed test 'colorztext off: }>)]@b(: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: '}>)]'
+#     expected: '}>)])'
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'x)>}]'
+#     expected: 'x>}]'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) x)>}] post'
+#     expected: 'pre) x>}] post)'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'x)>}]'
+#     expected: 'x>}])'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [x)>}]] post'
+#     expected: 'pre [x>}]] post'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'x)>}]'
+#     expected: 'x>}]'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) x)>}] post'
+#     expected: 'pre) x>}] post)'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'x)>}]'
+#     expected: 'x>}])'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [x)>}]] post'
+#     expected: 'pre [x>}]] post'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: 'x)>}]'
+#     expected: 'x>}]'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) x)>}] post'
+#     expected: 'pre) x>}] post)'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: 'x)>}]'
+#     expected: 'x>}])'
+
+#   Failed test 'colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [x)>}]] post'
+#     expected: 'pre [x>}]] post'
+
+#   Failed test 'colorztext off: @((()>}]: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: '(()>}]'
+#     expected: '((>}]'
+
+#   Failed test 'colorztext off: @((()>}]: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) (()>}] post'
+#     expected: 'pre) ((>}] post)'
+
+#   Failed test 'colorztext off: @((()>}]: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: '(()>}]'
+#     expected: '((>}])'
+
+#   Failed test 'colorztext off: @((()>}]: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [(()>}]] post'
+#     expected: 'pre [((>}]] post'
+
+#   Failed test 'colorztext off: @b[)]@b[>]@b[}]@b[]]: draws the same text'
+#   at ./wt-mt199/t/style-boldify.t line 78.
+#          got: '))]>}]'
+#     expected: ')>}]'
+
+#   Failed test 'colorztext off: @b[)]@b[>]@b[}]@b[]]: outside text is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 79.
+#          got: 'pre) ))]>}] post)'
+#     expected: 'pre) )>}] post)'
+
+#   Failed test 'colorztext off: @b[)]@b[>]@b[}]@b[]]: bold does not leak'
+#   at ./wt-mt199/t/style-boldify.t line 83.
+#          got: '))]>}])'
+#     expected: ')>}])'
+
+#   Failed test 'colorztext off: @b[)]@b[>]@b[}]@b[]]: outside markup is not disturbed'
+#   at ./wt-mt199/t/style-boldify.t line 85.
+#          got: 'pre [))]>}] post'
+#     expected: 'pre [)>}]] post'
+
+#   Failed test 'colorztext off: too deeply nested markup is left plain'
+#   at ./wt-mt199/t/style-boldify.t line 90.
+#          got: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)@b[)]@b(>}])'
+#     expected: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)>}]'
+
+#   Failed test 'colorztext off: too deeply nested markup is left plain'
+#   at ./wt-mt199/t/style-boldify.t line 90.
+#          got: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)@b[)]@b(>}])'
+#     expected: '@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(x)>}]'
+
+#   Failed test 'colorztext off: too deeply nested markup is left plain'
+#   at ./wt-mt199/t/style-boldify.t line 90.
+#          got: '@b(@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[x)@b[)]@b(>}]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]])'
+#     expected: '@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[@i[x)>}]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]'
+
+#   Failed test 'incoming personal ping draws its text without a stray )'
+#   at ./wt-mt199/t/style-boldify.t line 122.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob'
+
+#   Failed test 'ping instance x)>}]: the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x)>}]] from bob'
+
+#   Failed test 'ping instance a)>}]@b(: the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i a)>}]] from bob)'
+#     expected: 'PING [-i a)>}]] from bob'
+
+#   Failed test 'ping instance @b(x)>}]: the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i x)>}]] from bob)'
+#     expected: 'PING [-i x>}]] from bob'
+
+#   Failed test 'ping instance a@)>}]: the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i a@)>}]] from bob)'
+#     expected: 'PING [-i a@)>}]] from bob'
+
+#   Failed test 'ping instance a b)>}]'": the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i "a b)>}]'"'"'""] from bob)'
+#     expected: 'PING [-i "a b)>}]'"'"'""] from bob'
+
+#   Failed test 'ping instance )>}]@i{: the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i )>}]] from bob)'
+#     expected: 'PING [-i )>}]] from bob'
+
+#   Failed test 'ping instance x)>}]\n@b(: the ping draws the same bold or not'
+#   at ./wt-mt199/t/style-boldify.t line 130.
+#          got: 'PING) [-i 'x)>}]
+# '] from bob)'
+#     expected: 'PING [-i 'x)>}]
+# '] from bob'
+# Looks like you failed 128 tests of 368.
+t/style-boldify.t ........... 
+not ok 16 - colorztext on: @b(PING) [-i x)>}]] from @b(bob): draws the same text
+not ok 17 - colorztext on: @b(PING) [-i x)>}]] from @b(bob): outside text is not disturbed
+not ok 18 - colorztext on: @b(PING) [-i x)>}]] from @b(bob): bold does not leak
+not ok 19 - colorztext on: @b(PING) [-i x)>}]] from @b(bob): outside markup is not disturbed
+not ok 21 - colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: draws the same text
+not ok 22 - colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: outside text is not disturbed
+not ok 23 - colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: bold does not leak
+not ok 24 - colorztext on: @b(PING) [-i x)>}]] from @b(bob)@b(: outside markup is not disturbed
+not ok 26 - colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): draws the same text
+not ok 27 - colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): outside text is not disturbed
+not ok 28 - colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): bold does not leak
+not ok 29 - colorztext on: @b(a) @i<b> @bold{c} @italic[d] @(e): outside markup is not disturbed
+not ok 31 - colorztext on: )>}]\n@b(two\nlines)\n: draws the same text
+not ok 32 - colorztext on: )>}]\n@b(two\nlines)\n: outside text is not disturbed
+not ok 33 - colorztext on: )>}]\n@b(two\nlines)\n: bold does not leak
+not ok 34 - colorztext on: )>}]\n@b(two\nlines)\n: outside markup is not disturbed
+not ok 76 - colorztext on: @color(red)x)>}]: draws the same text
+not ok 77 - colorztext on: @color(red)x)>}]: outside text is not disturbed
+not ok 78 - colorztext on: @color(red)x)>}]: bold does not leak
+not ok 79 - colorztext on: @color(red)x)>}]: outside markup is not disturbed
+not ok 92 - colorztext on: )>}]@color(: outside text is not disturbed
+not ok 93 - colorztext on: )>}]@color(: bold does not leak
+not ok 96 - colorztext on: )>}]@b{@color{: draws the same text
+not ok 97 - colorztext on: )>}]@b{@color{: outside text is not disturbed
+not ok 98 - colorztext on: )>}]@b{@color{: bold does not leak
+not ok 99 - colorztext on: )>}]@b{@color{: outside markup is not disturbed
+not ok 101 - colorztext on: )>}]@color(red: draws the same text
+not ok 102 - colorztext on: )>}]@color(red: outside text is not disturbed
+not ok 103 - colorztext on: )>}]@color(red: bold does not leak
+not ok 104 - colorztext on: )>}]@color(red: outside markup is not disturbed
+not ok 106 - colorztext on: )>}]@i[@color<x@@: draws the same text
+not ok 107 - colorztext on: )>}]@i[@color<x@@: outside text is not disturbed
+not ok 108 - colorztext on: )>}]@i[@color<x@@: bold does not leak
+not ok 109 - colorztext on: )>}]@i[@color<x@@: outside markup is not disturbed
+not ok 111 - colorztext on: )>}]@i{unclosed: draws the same text
+not ok 112 - colorztext on: )>}]@i{unclosed: outside text is not disturbed
+not ok 113 - colorztext on: )>}]@i{unclosed: bold does not leak
+not ok 114 - colorztext on: )>}]@i{unclosed: outside markup is not disturbed
+not ok 122 - colorztext on: )>}]@b(@b(@b(: outside text is not disturbed
+not ok 123 - colorztext on: )>}]@b(@b(@b(: bold does not leak
+not ok 137 - colorztext on: }>)]@b(: outside text is not disturbed
+not ok 138 - colorztext on: }>)]@b(: bold does not leak
+not ok 151 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text
+not ok 152 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed
+not ok 153 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak
+not ok 154 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed
+not ok 156 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text
+not ok 157 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed
+not ok 158 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak
+not ok 159 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed
+not ok 161 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text
+not ok 162 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed
+not ok 163 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak
+not ok 164 - colorztext on: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed
+not ok 166 - colorztext on: @((()>}]: draws the same text
+not ok 167 - colorztext on: @((()>}]: outside text is not disturbed
+not ok 168 - colorztext on: @((()>}]: bold does not leak
+not ok 169 - colorztext on: @((()>}]: outside markup is not disturbed
+not ok 176 - colorztext on: @b[)]@b[>]@b[}]@b[]]: draws the same text
+not ok 177 - colorztext on: @b[)]@b[>]@b[}]@b[]]: outside text is not disturbed
+not ok 178 - colorztext on: @b[)]@b[>]@b[}]@b[]]: bold does not leak
+not ok 179 - colorztext on: @b[)]@b[>]@b[}]@b[]]: outside markup is not disturbed
+not ok 180 - colorztext on: too deeply nested markup is left plain
+not ok 181 - colorztext on: too deeply nested markup is left plain
+not ok 182 - colorztext on: too deeply nested markup is left plain
+not ok 194 - colorztext off: @b(PING) [-i x)>}]] from @b(bob): draws the same text
+not ok 195 - colorztext off: @b(PING) [-i x)>}]] from @b(bob): outside text is not disturbed
+not ok 196 - colorztext off: @b(PING) [-i x)>}]] from @b(bob): bold does not leak
+not ok 197 - colorztext off: @b(PING) [-i x)>}]] from @b(bob): outside markup is not disturbed
+not ok 199 - colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: draws the same text
+not ok 200 - colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: outside text is not disturbed
+not ok 201 - colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: bold does not leak
+not ok 202 - colorztext off: @b(PING) [-i x)>}]] from @b(bob)@b(: outside markup is not disturbed
+not ok 204 - colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): draws the same text
+not ok 205 - colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): outside text is not disturbed
+not ok 206 - colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): bold does not leak
+not ok 207 - colorztext off: @b(a) @i<b> @bold{c} @italic[d] @(e): outside markup is not disturbed
+not ok 209 - colorztext off: )>}]\n@b(two\nlines)\n: draws the same text
+not ok 210 - colorztext off: )>}]\n@b(two\nlines)\n: outside text is not disturbed
+not ok 211 - colorztext off: )>}]\n@b(two\nlines)\n: bold does not leak
+not ok 212 - colorztext off: )>}]\n@b(two\nlines)\n: outside markup is not disturbed
+not ok 274 - colorztext off: )>}]@b{@color{: draws the same text
+not ok 275 - colorztext off: )>}]@b{@color{: outside text is not disturbed
+not ok 276 - colorztext off: )>}]@b{@color{: bold does not leak
+not ok 277 - colorztext off: )>}]@b{@color{: outside markup is not disturbed
+not ok 284 - colorztext off: )>}]@i[@color<x@@: draws the same text
+not ok 285 - colorztext off: )>}]@i[@color<x@@: outside text is not disturbed
+not ok 286 - colorztext off: )>}]@i[@color<x@@: bold does not leak
+not ok 287 - colorztext off: )>}]@i[@color<x@@: outside markup is not disturbed
+not ok 289 - colorztext off: )>}]@i{unclosed: draws the same text
+not ok 290 - colorztext off: )>}]@i{unclosed: outside text is not disturbed
+not ok 291 - colorztext off: )>}]@i{unclosed: bold does not leak
+not ok 292 - colorztext off: )>}]@i{unclosed: outside markup is not disturbed
+not ok 300 - colorztext off: )>}]@b(@b(@b(: outside text is not disturbed
+not ok 301 - colorztext off: )>}]@b(@b(@b(: bold does not leak
+not ok 315 - colorztext off: }>)]@b(: outside text is not disturbed
+not ok 316 - colorztext off: }>)]@b(: bold does not leak
+not ok 329 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text
+not ok 330 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed
+not ok 331 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak
+not ok 332 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed
+not ok 334 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text
+not ok 335 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed
+not ok 336 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak
+not ok 337 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed
+not ok 339 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: draws the same text
+not ok 340 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside text is not disturbed
+not ok 341 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: bold does not leak
+not ok 342 - colorztext off: @b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@b(@: outside markup is not disturbed
+not ok 344 - colorztext off: @((()>}]: draws the same text
+not ok 345 - colorztext off: @((()>}]: outside text is not disturbed
+not ok 346 - colorztext off: @((()>}]: bold does not leak
+not ok 347 - colorztext off: @((()>}]: outside markup is not disturbed
+not ok 354 - colorztext off: @b[)]@b[>]@b[}]@b[]]: draws the same text
+not ok 355 - colorztext off: @b[)]@b[>]@b[}]@b[]]: outside text is not disturbed
+not ok 356 - colorztext off: @b[)]@b[>]@b[}]@b[]]: bold does not leak
+not ok 357 - colorztext off: @b[)]@b[>]@b[}]@b[]]: outside markup is not disturbed
+not ok 358 - colorztext off: too deeply nested markup is left plain
+not ok 359 - colorztext off: too deeply nested markup is left plain
+not ok 360 - colorztext off: too deeply nested markup is left plain
+not ok 361 - incoming personal ping draws its text without a stray )
+not ok 362 - ping instance x)>}]: the ping draws the same bold or not
+not ok 363 - ping instance a)>}]@b(: the ping draws the same bold or not
+not ok 364 - ping instance @b(x)>}]: the ping draws the same bold or not
+not ok 365 - ping instance a@)>}]: the ping draws the same bold or not
+not ok 366 - ping instance a b)>}]'": the ping draws the same bold or not
+not ok 367 - ping instance )>}]@i{: the ping draws the same bold or not
+not ok 368 - ping instance x)>}]\n@b(: the ping draws the same bold or not
+Failed 128/368 subtests 
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/style-boldify.t         (Wstat: 0 Tests: 368 Failed: 128)
+  Failed tests:  16-19, 21-24, 26-29, 31-34, 76-79, 92-93
+                96-99, 101-104, 106-109, 111-114, 122-123
+                137-138, 151-154, 156-159, 161-164, 166-169
+                176-182, 194-197, 199-202, 204-207, 209-212
+                274-277, 284-287, 289-292, 300-301, 315-316
+                329-332, 334-337, 339-342, 344-347, 354-368
+Files=6, Tests=900,  0 wallclock secs ( 0.03 usr  0.01 sys +  0.40 cusr  0.04 csys =  0.48 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

@@ -1,0 +1,24 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+
+#   Failed test 'loading the module loader does not load PAR'
+#   at ./wt-mt200/t/moduleloader.t line 45.
+
+#   Failed test 'PAR is not loaded without a .par module'
+#   at ./wt-mt200/t/moduleloader.t line 48.
+# Looks like you failed 2 tests of 8.
+t/moduleloader.t ............ 
+not ok 1 - loading the module loader does not load PAR
+not ok 3 - PAR is not loaded without a .par module
+Failed 2/8 subtests 
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/moduleloader.t          (Wstat: 0 Tests: 8 Failed: 2)
+  Failed tests:  1, 3
+Files=6, Tests=540,  0 wallclock secs ( 0.03 usr  0.01 sys +  0.37 cusr  0.09 csys =  0.50 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

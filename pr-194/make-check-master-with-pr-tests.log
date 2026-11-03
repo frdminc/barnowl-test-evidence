@@ -1,0 +1,18 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+Undefined subroutine &BarnOwl::Style::Reflow::reflow called at ./wt-mt194/t/reflow.t line 19.
+t/reflow.t .................. 
+Dubious, test returned 255 (wstat 65280, 0xff00)
+No subtests run 
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/reflow.t                (Wstat: 65280 (exited 255) Tests: 0 Failed: 0)
+  Non-zero exit status: 255
+  Parse errors: No plan found in TAP output
+Files=6, Tests=532,  0 wallclock secs ( 0.02 usr  0.00 sys +  0.35 cusr  0.05 csys =  0.42 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

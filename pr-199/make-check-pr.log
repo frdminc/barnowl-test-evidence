@@ -1,0 +1,20 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+t/style-boldify.t ........... ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+All tests successful.
+Files=6, Tests=900,  1 wallclock secs ( 0.03 usr  0.01 sys +  0.38 cusr  0.04 csys =  0.46 CPU)
+Result: PASS
+PASS runtests.sh (exit status: 0)

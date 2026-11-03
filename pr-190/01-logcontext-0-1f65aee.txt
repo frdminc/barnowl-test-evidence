@@ -1,0 +1,14 @@
+### build wt-0-1f65aee (LD_PRELOAD delaylogthread.so, LOGTHREAD_DELAY=20)
+11:22:50 logging thread created; delaying its start (shim)
+11:22:55 injecting "early" (logger thread not yet started)
+11:23:10 logging thread function starting now
+11:23:19 injecting "late" (logger thread running)
+### files in $HOME/zlog/people after :quit:
+--- late: 1 entries
+Class: message Instance: personal
+Time: Tue Nov  3 11:23:19 2026 Host: host.example.org
+From: test <late>
+
+message from late
+
+### pane after quit: EXITED

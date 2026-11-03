@@ -1,0 +1,1 @@
+creation of private subdirectory /tmp/par-626f78 failed (errno=Read-only file system) at /usr/share/perl5/PAR/SetupTemp.pm line 107.

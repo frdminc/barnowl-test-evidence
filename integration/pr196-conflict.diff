@@ -1,0 +1,125 @@
+diff --cc perl/lib/BarnOwl/Style/Default.pm
+index b72d5e8,f73821d..0000000
+--- a/perl/lib/BarnOwl/Style/Default.pm
++++ b/perl/lib/BarnOwl/Style/Default.pm
+@@@ -92,11 -55,11 +92,16 @@@ sub format_login 
+      my $self = shift;
+      my $m = shift;
+      return sprintf(
+ -        '@b<%s%s> for @b(%s) (%s) %s',
+ +        '@b<%s%s> for %s (%s) %s',
+          uc( $m->login ),
+          $m->login_type,
+++<<<<<<< HEAD
+ +        $self->bold_ztext($self->escape_ztext($m->pretty_sender)),
+ +        $self->escape_ztext($m->login_extra),
+++=======
++         $self->humanize($m->pretty_sender, 1),
++         $self->humanize(maybe($m->login_extra), 1),
+++>>>>>>> pr196
+          $self->format_time($m)
+         );
+  }
+@@@ -104,10 -67,9 +109,16 @@@
+  sub format_ping {
+      my $self = shift;
+      my $m = shift;
+++<<<<<<< HEAD
+ +    my $personal_context = $self->escape_ztext($m->personal_context);
+ +    $personal_context = ' [' . $personal_context . ']' if $personal_context;
+ +    return "\@b(PING)" . $personal_context . " from " .
+ +        $self->bold_ztext($self->escape_ztext($m->pretty_sender));
+++=======
++     my $personal_context = $m->personal_context;
++     $personal_context = ' [' . $self->humanize($personal_context, 1) . ']' if $personal_context;
++     return "\@b(PING)" . $personal_context . " from \@b(" . $self->humanize($m->pretty_sender, 1) . ")";
+++>>>>>>> pr196
+  }
+  
+  sub format_admin {
+@@@ -129,32 -91,29 +140,44 @@@ sub chat_header 
+      my $header;
+      if ( $m->is_personal ) {
+          my $personal_context = $m->personal_context;
+ -        $personal_context = ' [' . $self->humanize($personal_context, 1) . ']' if $personal_context;
+ +        $personal_context = ' [' .
+ +            $self->humanize($self->escape_ztext($personal_context), 1) . ']'
+ +            if $personal_context;
+  
+          if ( $m->direction eq "out" ) {
+++<<<<<<< HEAD
+ +            $header = ucfirst $m->type . $personal_context . " sent to " .
+ +                $self->escape_ztext($m->pretty_recipient);
+++=======
++             $header = ucfirst $m->type . $personal_context . " sent to " . $self->humanize($m->pretty_recipient, 1);
+++>>>>>>> pr196
+          } else {
+              $header = ucfirst $m->type . $personal_context . " from ";
+              if(defined($m->auth) && ($m->auth ne "YES")) {
+                  $header .= "UNAUTH: ";
+              }
+++<<<<<<< HEAD
+ +            $header .= $self->escape_ztext(maybe($m->pretty_sender));
+++=======
++             $header .= $self->humanize(maybe($m->pretty_sender), 1);
+++>>>>>>> pr196
+          }
+      } else {
+ -        $header = $self->humanize($m->context, 1);
+ +        $header = $self->humanize($self->escape_ztext($m->context), 1);
+          if(defined $m->subcontext) {
+ -            $header .= ' / ' . $self->humanize($m->subcontext, 1);
+ +            $header .= ' / ' . $self->humanize($self->escape_ztext($m->subcontext), 1);
+          }
+          $header .= ' / ';
+          if(defined($m->auth) && ($m->auth ne "YES")) {
+              $header .= "UNAUTH: ";
+          }
+++<<<<<<< HEAD
+ +        $header .= $self->bold_ztext($self->escape_ztext(maybe($m->pretty_sender)));
+++=======
++         $header .= '@b{' . $self->humanize(maybe($m->pretty_sender), 1) . '}';
+++>>>>>>> pr196
+          if (defined($m->realm) && $m->realm ne BarnOwl::zephyr_getrealm()) {
+ -            $header .= ' {' . $self->humanize($m->realm, 1) . '}';
+ +            $header .= ' {' . $self->humanize($self->escape_ztext($m->realm), 1) . '}';
+          }
+      }
+  
+diff --cc perl/lib/BarnOwl/Style/OneLine.pm
+index e200f54,6a364fc..0000000
+--- a/perl/lib/BarnOwl/Style/OneLine.pm
++++ b/perl/lib/BarnOwl/Style/OneLine.pm
+@@@ -21,19 -21,19 +21,32 @@@ sub maybe 
+  sub format_login {
+    my $self = shift;
+    my $m = shift;
+++<<<<<<< HEAD
+ +  return $self->escape_ztext(sprintf(
+++=======
++   return $self->humanize_short(sprintf(
+++>>>>>>> pr196
+      BASE_FORMAT,
+      '<',
+      $m->type,
+      uc( $m->login ),
+++<<<<<<< HEAD
+ +    $m->pretty_sender))
+ +    . $self->escape_ztext($m->login_extra ? "at ".$m->login_extra : '');
+++=======
++     $m->pretty_sender)
++     . ($m->login_extra ? "at ".$m->login_extra : ''));
+++>>>>>>> pr196
+  }
+  
+  sub format_ping {
+    my $self = shift;
+    my $m = shift;
+++<<<<<<< HEAD
+ +  return $self->escape_ztext(sprintf(
+++=======
++   return $self->humanize_short(sprintf(
+++>>>>>>> pr196
+      BASE_FORMAT,
+      '<',
+      $m->type,

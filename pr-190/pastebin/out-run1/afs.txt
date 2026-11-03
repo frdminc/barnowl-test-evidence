@@ -1,0 +1,5 @@
+## after afs-1:
+## unlog done in test PAG 11:25:45
+## djbclark file after afs-2 (expect only afs-1):
+## aklog again 11:25:52; waiting 75s for flush-logs-interval=1 timer, no manual :flush-logs
+## djbclark file after timer (expect afs-1 and afs-2):

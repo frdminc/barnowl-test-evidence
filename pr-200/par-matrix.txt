@@ -1,0 +1,14 @@
+== master sandbox goose: 
+== master sandbox duck: 
+   stderr/errors mentioning Duck/PAR: 1
+     creation of private subdirectory /tmp/par-626f78 failed (errno=Read-only file system) at /usr/share/perl5/PAR/SetupTemp.pm line 107.
+== pr sandbox goose: 
+== pr sandbox duck: 
+   stderr/errors mentioning Duck/PAR: 1
+     creation of private subdirectory /tmp/par-626f78 failed (errno=Read-only file system) at /usr/share/perl5/PAR/SetupTemp.pm line 107.
+== master nosandbox goose: 
+== master nosandbox duck: 
+   stderr/errors mentioning Duck/PAR: 0
+== pr nosandbox goose: 
+== pr nosandbox duck: 
+   stderr/errors mentioning Duck/PAR: 0

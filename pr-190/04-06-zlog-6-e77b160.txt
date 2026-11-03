@@ -1,0 +1,30 @@
+### build wt-6-e77b160: files under $HOME/zlog/people after injecting the 2 messages
+----- people/alice : 1 entries
+Class: message Instance: personal
+Time: Tue Nov  3 11:14:25 2026 Host: host.example.org
+From: test <alice>
+
+CC: alice tester
+hello, CC line repeats the sender alice
+
+----- people/all : 2 entries
+Class: message Instance: personal
+Time: Tue Nov  3 11:14:25 2026 Host: host.example.org
+From: test <alice>
+
+CC: alice tester
+hello, CC line repeats the sender alice
+
+Class: message Instance: personal
+Time: Tue Nov  3 11:14:25 2026 Host: host.example.org
+From: test <bob>
+
+plain personal from bob
+
+----- people/bob : 1 entries
+Class: message Instance: personal
+Time: Tue Nov  3 11:14:25 2026 Host: host.example.org
+From: test <bob>
+
+plain personal from bob
+

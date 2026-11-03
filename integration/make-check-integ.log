@@ -1,0 +1,38 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/BarnOwl_Style_Default.t ... ok
+
+#   Failed test 'delete, oneline'
+#   at ./wt-integ/t/BarnOwl_Style_Humanize.t line 170.
+#          got: 'a@b(^?)b'
+#     expected: 'a@b(\x{7f})b'
+# Looks like you failed 1 test of 324.
+t/BarnOwl_Style_Humanize.t .. 
+not ok 302 - delete, oneline
+Failed 1/324 subtests 
+t/completion.t .............. ok
+t/moduleloader.t ............ ok
+t/reflow.t .................. ok
+t/style-basic.t ............. ok
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+t/style-boldify.t ........... ok
+t/style-humanize-del.t ...... ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/BarnOwl_Style_Humanize.t (Wstat: 0 Tests: 324 Failed: 1)
+  Failed test:  302
+Files=12, Tests=1580,  4 wallclock secs ( 0.06 usr  0.02 sys +  3.28 cusr  0.20 csys =  3.56 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

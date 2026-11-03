@@ -1,0 +1,26 @@
+----- zlog/all : 2 entries
+Class: message Instance: test-pr190-pr
+Time: Tue Nov  3 11:32:44 2026 Host: HOST1
+From: djbclark <djbclark>
+
+c6 pr personal self-send
+
+Class: message Instance: test-pr190-pr
+Time: Tue Nov  3 11:32:44 2026 Host: HOST2.EXAMPLE
+From: djbclark <djbclark>
+
+c6 pr personal self-send
+
+----- zlog/djbclark : 2 entries
+Class: message Instance: test-pr190-pr
+Time: Tue Nov  3 11:32:44 2026 Host: HOST1
+From: djbclark <djbclark>
+
+c6 pr personal self-send
+
+Class: message Instance: test-pr190-pr
+Time: Tue Nov  3 11:32:44 2026 Host: HOST2.EXAMPLE
+From: djbclark <djbclark>
+
+c6 pr personal self-send
+

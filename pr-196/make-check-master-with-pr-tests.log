@@ -1,0 +1,1311 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+
+#   Failed test 'class message, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / a
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / a^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from a
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from a^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: a
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: a^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: a
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: a^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to a
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to a^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for a
+# b (host tty) 12:00'
+#     expected: 'LOGIN for a^Jb (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(a
+# b) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from a
+# b'
+#     expected: 'PING from a^Jb'
+
+#   Failed test 'ping, sender, no newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(a
+# b)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / ^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from ^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: ^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: ^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to ^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for 
+# b (host tty) 12:00'
+#     expected: 'LOGIN for ^Jb (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(
+# b) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from 
+# b'
+#     expected: 'PING from ^Jb'
+
+#   Failed test 'ping, sender, no newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(
+# b)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / a
+#   12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / a^J  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from a
+#   12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from a^J  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: a
+#   12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: a^J  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: a
+#   12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: a^J  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to a
+#   12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to a^J  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for a
+#  (host tty) 12:00'
+#     expected: 'LOGIN for a^J (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(a
+# ) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from a
+# '
+#     expected: 'PING from a^J'
+
+#   Failed test 'ping, sender, no newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(a
+# )>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / a
+# 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / a^J^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '3'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from a
+# 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from a^J^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '3'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: a
+# 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: a^J^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '3'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: a
+# 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: a^J^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '3'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to a
+# 
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to a^J^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '3'
+#     expected: '1'
+
+#   Failed test 'login, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for a
+# 
+# b (host tty) 12:00'
+#     expected: 'LOGIN for a^J^Jb (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(a
+# 
+# b) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from a
+# 
+# b'
+#     expected: 'PING from a^J^Jb'
+
+#   Failed test 'ping, sender, no newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(a
+# 
+# b)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / a^M
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / a^M^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from a^M
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from a^M^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: a^M
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: a^M^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: a^M
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: a^M^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to a^M
+# b  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to a^M^Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for a^M
+# b (host tty) 12:00'
+#     expected: 'LOGIN for a^M^Jb (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(a@b(^M)
+# b) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from a^M
+# b'
+#     expected: 'PING from a^M^Jb'
+
+#   Failed test 'ping, sender, no newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(a@b(^M)
+# b)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / alice
+# From: root  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / alice^JFrom: root  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from alice
+# From: root  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from alice^JFrom: root  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: alice
+# From: root  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: alice^JFrom: root  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: alice
+# From: root  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: alice^JFrom: root  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to alice
+# From: root  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to alice^JFrom: root  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for alice
+# From: root (host tty) 12:00'
+#     expected: 'LOGIN for alice^JFrom: root (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(alice
+# From: root) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from alice
+# From: root'
+#     expected: 'PING from alice^JFrom: root'
+
+#   Failed test 'ping, sender, no newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(alice
+# From: root)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / a
+# ^[[2Jb  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / a^J^[[2Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from a
+# ^[[2Jb  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from a^J^[[2Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: a
+# ^[[2Jb  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: a^J^[[2Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: a
+# ^[[2Jb  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: a^J^[[2Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to a
+# ^[[2Jb  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to a^J^[[2Jb  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for a
+# ^[[2Jb (host tty) 12:00'
+#     expected: 'LOGIN for a^J^[[2Jb (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(a
+# @b(^[)[2Jb) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from a
+# ^[[2Jb'
+#     expected: 'PING from a^J^[[2Jb'
+
+#   Failed test 'ping, sender, no newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(a
+# @b(^[)[2Jb)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'class message, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 91.
+#          got: 'message / personal / a
+# ^Ab  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / a^J^Ab  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, sender, one newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 93.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal in, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 96.
+#          got: 'Zephyr from a
+# ^Ab  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from a^J^Ab  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, sender, one newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 98.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated personal, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 102.
+#          got: 'Zephyr from UNAUTH: a
+# ^Ab  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from UNAUTH: a^J^Ab  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, one newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 104.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'unauthenticated class message, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 107.
+#          got: 'message / personal / UNAUTH: a
+# ^Ab  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / UNAUTH: a^J^Ab  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, one newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 109.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'personal out, recipient: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 113.
+#          got: 'Zephyr sent to a
+# ^Ab  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to a^J^Ab  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, recipient, one newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 115.
+#          got: '2'
+#     expected: '1'
+
+#   Failed test 'login, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 120.
+#          got: 'LOGIN for a
+# ^Ab (host tty) 12:00'
+#     expected: 'LOGIN for a^J^Ab (host tty) 12:00'
+
+#   Failed test 'login, sender, no newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 121.
+#                   '@b<LOGIN> for @b(a
+# @b(^A)b) (host tty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'logout, tty with newline'
+#   at ./wt-mt196/t/style-header-newline.t line 125.
+#          got: 'LOGOUT for alice (host t
+# ty) 12:00'
+#     expected: 'LOGOUT for alice (host t^Jty) 12:00'
+
+#   Failed test 'logout, tty with newline, no newline'
+#   at ./wt-mt196/t/style-header-newline.t line 126.
+#                   '@b<LOGOUT> for @b(alice) (host t
+# ty) 12:00'
+#           matches '(?^:\n)'
+
+#   Failed test 'ping, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 130.
+#          got: 'PING from a
+# ^Ab'
+#     expected: 'PING from a^J^Ab'
+
+#   Failed test 'ping, sender, no newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 131.
+#                   '@b<@b(PING) from @b(a
+# @b(^A)b)>'
+#           matches '(?^:\n)'
+
+#   Failed test 'newline in a sender is shown as bold ^J'
+#   at ./wt-mt196/t/style-header-newline.t line 135.
+#          got: 'message / personal / @b{a
+# b}  12:00  (zsig)
+#     hi'
+#     expected: 'message / personal / @b{a@b(^J)b}  12:00  (zsig)
+#     hi'
+
+#   Failed test 'oneline login, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       a
+# b          at host tty'
+#     expected: '< zephyr        LOGIN       a?b          at host tty'
+
+#   Failed test 'oneline login, sender, no newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       a
+# b          at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        a
+# b          '
+#     expected: '< zephyr        PING        a?b          '
+
+#   Failed test 'oneline ping, sender, no newline: a^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        a
+# b          )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       
+# b           at host tty'
+#     expected: '< zephyr        LOGIN       ?b           at host tty'
+
+#   Failed test 'oneline login, sender, no newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       
+# b           at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        
+# b           '
+#     expected: '< zephyr        PING        ?b           '
+
+#   Failed test 'oneline ping, sender, no newline: ^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        
+# b           )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       a
+#            at host tty'
+#     expected: '< zephyr        LOGIN       a?           at host tty'
+
+#   Failed test 'oneline login, sender, no newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       a
+#            at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        a
+#            '
+#     expected: '< zephyr        PING        a?           '
+
+#   Failed test 'oneline ping, sender, no newline: a^J'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        a
+#            )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       a
+# 
+# b         at host tty'
+#     expected: '< zephyr        LOGIN       a??b         at host tty'
+
+#   Failed test 'oneline login, sender, no newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       a
+# 
+# b         at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        a
+# 
+# b         '
+#     expected: '< zephyr        PING        a??b         '
+
+#   Failed test 'oneline ping, sender, no newline: a^J^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        a
+# 
+# b         )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       a^M
+# b         at host tty'
+#     expected: '< zephyr        LOGIN       a??b         at host tty'
+
+#   Failed test 'oneline login, sender, no newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       a@b(^M)
+# b         at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        a^M
+# b         '
+#     expected: '< zephyr        PING        a??b         '
+
+#   Failed test 'oneline ping, sender, no newline: a^M^Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        a@b(^M)
+# b         )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       alice
+# From:  at host tty'
+#     expected: '< zephyr        LOGIN       alice?From:  at host tty'
+
+#   Failed test 'oneline login, sender, no newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       alice
+# From:  at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        alice
+# From:  '
+#     expected: '< zephyr        PING        alice?From:  '
+
+#   Failed test 'oneline ping, sender, no newline: alice^JFrom: root'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        alice
+# From:  )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       a
+# ^[[2Jb      at host tty'
+#     expected: '< zephyr        LOGIN       a??[2Jb      at host tty'
+
+#   Failed test 'oneline login, sender, no newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       a
+# @b(^[)[2Jb      at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        a
+# ^[[2Jb      '
+#     expected: '< zephyr        PING        a??[2Jb      '
+
+#   Failed test 'oneline ping, sender, no newline: a^J^[[2Jb'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        a
+# @b(^[)[2Jb      )'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline login, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 167.
+#          got: '< zephyr        LOGIN       a
+# ^Ab         at host tty'
+#     expected: '< zephyr        LOGIN       a??b         at host tty'
+
+#   Failed test 'oneline login, sender, no newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 169.
+#                   '< zephyr        LOGIN       a
+# @b(^A)b         at host tty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline logout, tty with newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 173.
+#          got: '< zephyr        LOGOUT      alice        at host t
+# ty'
+#     expected: '< zephyr        LOGOUT      alice        at host t?ty'
+
+#   Failed test 'oneline logout, tty with newline, no newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 175.
+#                   '< zephyr        LOGOUT      alice        at host t
+# ty'
+#           matches '(?^:\n)'
+
+#   Failed test 'oneline ping, sender: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 179.
+#          got: '< zephyr        PING        a
+# ^Ab         '
+#     expected: '< zephyr        PING        a??b         '
+
+#   Failed test 'oneline ping, sender, no newline: a^J^Ab'
+#   at ./wt-mt196/t/style-header-newline.t line 181.
+#                   '@b(< zephyr        PING        a
+# @b(^A)b         )'
+#           matches '(?^:\n)'
+# Looks like you failed 177 tests of 212.
+t/style-header-newline.t .... 
+not ok 3 - class message, sender: a^Jb
+not ok 4 - class message, sender, one newline: a^Jb
+not ok 5 - personal in, sender: a^Jb
+not ok 6 - personal in, sender, one newline: a^Jb
+not ok 7 - unauthenticated personal, sender: a^Jb
+not ok 8 - unauthenticated personal, one newline: a^Jb
+not ok 9 - unauthenticated class message, sender: a^Jb
+not ok 10 - unauthenticated class message, one newline: a^Jb
+not ok 11 - personal out, recipient: a^Jb
+not ok 12 - personal out, recipient, one newline: a^Jb
+not ok 13 - login, sender: a^Jb
+not ok 14 - login, sender, no newline: a^Jb
+not ok 15 - logout, tty with newline
+not ok 16 - logout, tty with newline, no newline
+not ok 17 - ping, sender: a^Jb
+not ok 18 - ping, sender, no newline: a^Jb
+not ok 19 - class message, sender: ^Jb
+not ok 20 - class message, sender, one newline: ^Jb
+not ok 21 - personal in, sender: ^Jb
+not ok 22 - personal in, sender, one newline: ^Jb
+not ok 23 - unauthenticated personal, sender: ^Jb
+not ok 24 - unauthenticated personal, one newline: ^Jb
+not ok 25 - unauthenticated class message, sender: ^Jb
+not ok 26 - unauthenticated class message, one newline: ^Jb
+not ok 27 - personal out, recipient: ^Jb
+not ok 28 - personal out, recipient, one newline: ^Jb
+not ok 29 - login, sender: ^Jb
+not ok 30 - login, sender, no newline: ^Jb
+not ok 31 - logout, tty with newline
+not ok 32 - logout, tty with newline, no newline
+not ok 33 - ping, sender: ^Jb
+not ok 34 - ping, sender, no newline: ^Jb
+not ok 35 - class message, sender: a^J
+not ok 36 - class message, sender, one newline: a^J
+not ok 37 - personal in, sender: a^J
+not ok 38 - personal in, sender, one newline: a^J
+not ok 39 - unauthenticated personal, sender: a^J
+not ok 40 - unauthenticated personal, one newline: a^J
+not ok 41 - unauthenticated class message, sender: a^J
+not ok 42 - unauthenticated class message, one newline: a^J
+not ok 43 - personal out, recipient: a^J
+not ok 44 - personal out, recipient, one newline: a^J
+not ok 45 - login, sender: a^J
+not ok 46 - login, sender, no newline: a^J
+not ok 47 - logout, tty with newline
+not ok 48 - logout, tty with newline, no newline
+not ok 49 - ping, sender: a^J
+not ok 50 - ping, sender, no newline: a^J
+not ok 51 - class message, sender: a^J^Jb
+not ok 52 - class message, sender, one newline: a^J^Jb
+not ok 53 - personal in, sender: a^J^Jb
+not ok 54 - personal in, sender, one newline: a^J^Jb
+not ok 55 - unauthenticated personal, sender: a^J^Jb
+not ok 56 - unauthenticated personal, one newline: a^J^Jb
+not ok 57 - unauthenticated class message, sender: a^J^Jb
+not ok 58 - unauthenticated class message, one newline: a^J^Jb
+not ok 59 - personal out, recipient: a^J^Jb
+not ok 60 - personal out, recipient, one newline: a^J^Jb
+not ok 61 - login, sender: a^J^Jb
+not ok 62 - login, sender, no newline: a^J^Jb
+not ok 63 - logout, tty with newline
+not ok 64 - logout, tty with newline, no newline
+not ok 65 - ping, sender: a^J^Jb
+not ok 66 - ping, sender, no newline: a^J^Jb
+not ok 67 - class message, sender: a^M^Jb
+not ok 68 - class message, sender, one newline: a^M^Jb
+not ok 69 - personal in, sender: a^M^Jb
+not ok 70 - personal in, sender, one newline: a^M^Jb
+not ok 71 - unauthenticated personal, sender: a^M^Jb
+not ok 72 - unauthenticated personal, one newline: a^M^Jb
+not ok 73 - unauthenticated class message, sender: a^M^Jb
+not ok 74 - unauthenticated class message, one newline: a^M^Jb
+not ok 75 - personal out, recipient: a^M^Jb
+not ok 76 - personal out, recipient, one newline: a^M^Jb
+not ok 77 - login, sender: a^M^Jb
+not ok 78 - login, sender, no newline: a^M^Jb
+not ok 79 - logout, tty with newline
+not ok 80 - logout, tty with newline, no newline
+not ok 81 - ping, sender: a^M^Jb
+not ok 82 - ping, sender, no newline: a^M^Jb
+not ok 83 - class message, sender: alice^JFrom: root
+not ok 84 - class message, sender, one newline: alice^JFrom: root
+not ok 85 - personal in, sender: alice^JFrom: root
+not ok 86 - personal in, sender, one newline: alice^JFrom: root
+not ok 87 - unauthenticated personal, sender: alice^JFrom: root
+not ok 88 - unauthenticated personal, one newline: alice^JFrom: root
+not ok 89 - unauthenticated class message, sender: alice^JFrom: root
+not ok 90 - unauthenticated class message, one newline: alice^JFrom: root
+not ok 91 - personal out, recipient: alice^JFrom: root
+not ok 92 - personal out, recipient, one newline: alice^JFrom: root
+not ok 93 - login, sender: alice^JFrom: root
+not ok 94 - login, sender, no newline: alice^JFrom: root
+not ok 95 - logout, tty with newline
+not ok 96 - logout, tty with newline, no newline
+not ok 97 - ping, sender: alice^JFrom: root
+not ok 98 - ping, sender, no newline: alice^JFrom: root
+not ok 99 - class message, sender: a^J^[[2Jb
+not ok 100 - class message, sender, one newline: a^J^[[2Jb
+not ok 101 - personal in, sender: a^J^[[2Jb
+not ok 102 - personal in, sender, one newline: a^J^[[2Jb
+not ok 103 - unauthenticated personal, sender: a^J^[[2Jb
+not ok 104 - unauthenticated personal, one newline: a^J^[[2Jb
+not ok 105 - unauthenticated class message, sender: a^J^[[2Jb
+not ok 106 - unauthenticated class message, one newline: a^J^[[2Jb
+not ok 107 - personal out, recipient: a^J^[[2Jb
+not ok 108 - personal out, recipient, one newline: a^J^[[2Jb
+not ok 109 - login, sender: a^J^[[2Jb
+not ok 110 - login, sender, no newline: a^J^[[2Jb
+not ok 111 - logout, tty with newline
+not ok 112 - logout, tty with newline, no newline
+not ok 113 - ping, sender: a^J^[[2Jb
+not ok 114 - ping, sender, no newline: a^J^[[2Jb
+not ok 115 - class message, sender: a^J^Ab
+not ok 116 - class message, sender, one newline: a^J^Ab
+not ok 117 - personal in, sender: a^J^Ab
+not ok 118 - personal in, sender, one newline: a^J^Ab
+not ok 119 - unauthenticated personal, sender: a^J^Ab
+not ok 120 - unauthenticated personal, one newline: a^J^Ab
+not ok 121 - unauthenticated class message, sender: a^J^Ab
+not ok 122 - unauthenticated class message, one newline: a^J^Ab
+not ok 123 - personal out, recipient: a^J^Ab
+not ok 124 - personal out, recipient, one newline: a^J^Ab
+not ok 125 - login, sender: a^J^Ab
+not ok 126 - login, sender, no newline: a^J^Ab
+not ok 127 - logout, tty with newline
+not ok 128 - logout, tty with newline, no newline
+not ok 129 - ping, sender: a^J^Ab
+not ok 130 - ping, sender, no newline: a^J^Ab
+not ok 131 - newline in a sender is shown as bold ^J
+not ok 137 - oneline login, sender: a^Jb
+not ok 138 - oneline login, sender, no newline: a^Jb
+not ok 139 - oneline logout, tty with newline: a^Jb
+not ok 140 - oneline logout, tty with newline, no newline: a^Jb
+not ok 141 - oneline ping, sender: a^Jb
+not ok 142 - oneline ping, sender, no newline: a^Jb
+not ok 147 - oneline login, sender: ^Jb
+not ok 148 - oneline login, sender, no newline: ^Jb
+not ok 149 - oneline logout, tty with newline: ^Jb
+not ok 150 - oneline logout, tty with newline, no newline: ^Jb
+not ok 151 - oneline ping, sender: ^Jb
+not ok 152 - oneline ping, sender, no newline: ^Jb
+not ok 157 - oneline login, sender: a^J
+not ok 158 - oneline login, sender, no newline: a^J
+not ok 159 - oneline logout, tty with newline: a^J
+not ok 160 - oneline logout, tty with newline, no newline: a^J
+not ok 161 - oneline ping, sender: a^J
+not ok 162 - oneline ping, sender, no newline: a^J
+not ok 167 - oneline login, sender: a^J^Jb
+not ok 168 - oneline login, sender, no newline: a^J^Jb
+not ok 169 - oneline logout, tty with newline: a^J^Jb
+not ok 170 - oneline logout, tty with newline, no newline: a^J^Jb
+not ok 171 - oneline ping, sender: a^J^Jb
+not ok 172 - oneline ping, sender, no newline: a^J^Jb
+not ok 177 - oneline login, sender: a^M^Jb
+not ok 178 - oneline login, sender, no newline: a^M^Jb
+not ok 179 - oneline logout, tty with newline: a^M^Jb
+not ok 180 - oneline logout, tty with newline, no newline: a^M^Jb
+not ok 181 - oneline ping, sender: a^M^Jb
+not ok 182 - oneline ping, sender, no newline: a^M^Jb
+not ok 187 - oneline login, sender: alice^JFrom: root
+not ok 188 - oneline login, sender, no newline: alice^JFrom: root
+not ok 189 - oneline logout, tty with newline: alice^JFrom: root
+not ok 190 - oneline logout, tty with newline, no newline: alice^JFrom: root
+not ok 191 - oneline ping, sender: alice^JFrom: root
+not ok 192 - oneline ping, sender, no newline: alice^JFrom: root
+not ok 197 - oneline login, sender: a^J^[[2Jb
+not ok 198 - oneline login, sender, no newline: a^J^[[2Jb
+not ok 199 - oneline logout, tty with newline: a^J^[[2Jb
+not ok 200 - oneline logout, tty with newline, no newline: a^J^[[2Jb
+not ok 201 - oneline ping, sender: a^J^[[2Jb
+not ok 202 - oneline ping, sender, no newline: a^J^[[2Jb
+not ok 207 - oneline login, sender: a^J^Ab
+not ok 208 - oneline login, sender, no newline: a^J^Ab
+not ok 209 - oneline logout, tty with newline: a^J^Ab
+not ok 210 - oneline logout, tty with newline, no newline: a^J^Ab
+not ok 211 - oneline ping, sender: a^J^Ab
+not ok 212 - oneline ping, sender, no newline: a^J^Ab
+Failed 177/212 subtests 
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/style-header-newline.t  (Wstat: 0 Tests: 212 Failed: 177)
+  Failed tests:  3-131, 137-142, 147-152, 157-162, 167-172
+                177-182, 187-192, 197-202, 207-212
+Files=6, Tests=744,  1 wallclock secs ( 0.03 usr  0.01 sys +  0.39 cusr  0.05 csys =  0.48 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

@@ -1,0 +1,9 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+All tests successful.
+Files=5, Tests=532,  1 wallclock secs ( 0.02 usr  0.01 sys +  0.29 cusr  0.08 csys =  0.40 CPU)
+Result: PASS
+PASS runtests.sh (exit status: 0)

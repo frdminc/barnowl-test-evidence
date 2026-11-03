@@ -1,0 +1,17 @@
+### BarnOwl::zephyr_zwrite("zwrite bob -m hi", undef)
+ZSrvSendNotice class=message instance=personal recipient=bob opcode=
+  zsig=[]
+  body=[] (body length 0)
+    -> status line: 
+### BarnOwl::zephyr_zwrite("zwrite carol -m hello there", "")
+ZSrvSendNotice class=message instance=personal recipient=carol opcode=
+  zsig=[]
+  body=[] (body length 0)
+    -> status line: 
+### BarnOwl::zephyr_zwrite("zwrite dave", "body from MSG argument")
+ZSrvSendNotice class=message instance=personal recipient=dave opcode=
+  zsig=[]
+  body=[body from MSG argument] (body length 22)
+    -> status line: 
+### BarnOwl::zephyr_zwrite("zwrite -m hi bob", undef)
+    -> status line: 

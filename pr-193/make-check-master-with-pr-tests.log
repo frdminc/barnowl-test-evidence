@@ -1,0 +1,810 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+
+#   Failed test 'class message, hostile fields: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'cx / ix / sx} {rx} [ox]  12:00  (zsig
+#     hi'
+#     expected: 'c@b(x / i@b(x / s@b(x {r@b(x} [o@b(x]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to rx  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr sent to r@b(x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from sx  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr from s@b(x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c cx -i ix] from alice  12:00  (zsig
+#     hi>'
+#     expected: 'Zephyr [-c c@b(x -i i@b(x] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'cx / ix / UNAUTH: sx}  12:00  (zsig
+#     hi'
+#     expected: 'c@b(x / i@b(x / UNAUTH: s@b(x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c cx -i ix] from UNAUTH: sx  12:00  (zsig
+#     hi>'
+#     expected: 'Zephyr [-c c@b(x -i i@b(x] from UNAUTH: s@b(x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from sx'
+#     expected: 'PING from s@b(x'
+
+#   Failed test 'login, hostile sender and host: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for sx (hx tty 12:00'
+#     expected: 'LOGIN for s@b(x (h@b(x tty) 12:00'
+
+#   Failed test 'class message, hostile fields: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'cx / ix / sx {rx} [ox]  12:00  (zsig)
+#     hi'
+#     expected: 'c@color(red)x / i@color(red)x / s@color(red)x {r@color(red)x} [o@color(red)x]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to rx  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to r@color(red)x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from sx  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from s@color(red)x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c cx -i ix] from alice  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr [-c c@color(red)x -i i@color(red)x] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'cx / ix / UNAUTH: sx  12:00  (zsig)
+#     hi'
+#     expected: 'c@color(red)x / i@color(red)x / UNAUTH: s@color(red)x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c cx -i ix] from UNAUTH: sx  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr [-c c@color(red)x -i i@color(red)x] from UNAUTH: s@color(red)x  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from sx'
+#     expected: 'PING from s@color(red)x'
+
+#   Failed test 'login, hostile sender and host: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for sx (hx tty) 12:00'
+#     expected: 'LOGIN for s@color(red)x (h@color(red)x tty) 12:00'
+
+#   Failed test 'class message, hostile fields: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'c / i / s {r [o]  12:00  (zsig)
+#     hi'
+#     expected: 'c@bold{ / i@bold{ / s@bold{ {r@bold{} [o@bold{]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to r  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to r@bold{  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from s  12:00  (zsig)
+#     hi>'
+#     expected: 'Zephyr from s@bold{  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c c -i i] from alice  12:00  (zsig)
+#     hi>'
+#     expected: 'Zephyr [-c c@bold{ -i i@bold{] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'c / i / UNAUTH: s  12:00  (zsig)
+#     hi'
+#     expected: 'c@bold{ / i@bold{ / UNAUTH: s@bold{  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c c -i i] from UNAUTH: s  12:00  (zsig)
+#     hi>'
+#     expected: 'Zephyr [-c c@bold{ -i i@bold{] from UNAUTH: s@bold{  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from s)'
+#     expected: 'PING from s@bold{'
+
+#   Failed test 'login, hostile sender and host: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for s) (h tty) 12:00'
+#     expected: 'LOGIN for s@bold{ (h@bold{ tty) 12:00'
+
+#   Failed test 'class message, hostile fields: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'c@ / i@ / s@ {r@} [o@]  12:00  (zsig)
+#     hi'
+#     expected: 'c@@ / i@@ / s@@ {r@@} [o@@]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to r@  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr sent to r@@  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from s@  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from s@@  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c c@ -i i@] from alice  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr [-c c@@ -i i@@] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'c@ / i@ / UNAUTH: s@  12:00  (zsig)
+#     hi'
+#     expected: 'c@@ / i@@ / UNAUTH: s@@  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c c@ -i i@] from UNAUTH: s@  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr [-c c@@ -i i@@] from UNAUTH: s@@  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from s@'
+#     expected: 'PING from s@@'
+
+#   Failed test 'login, hostile sender and host: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for s@ (h@ tty) 12:00'
+#     expected: 'LOGIN for s@@ (h@@ tty) 12:00'
+
+#   Failed test 'class message, hostile fields: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'cx / ix / sx} {rx} [ox]  12:00  (zsig
+#     hi'
+#     expected: 'c@b(x)@b( / i@b(x)@b( / s@b(x)@b( {r@b(x)@b(} [o@b(x)@b(]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to rx  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr sent to r@b(x)@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from sx  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr from s@b(x)@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c cx -i ix] from alice  12:00  (zsig
+#     hi>'
+#     expected: 'Zephyr [-c c@b(x)@b( -i i@b(x)@b(] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'cx / ix / UNAUTH: sx}  12:00  (zsig
+#     hi'
+#     expected: 'c@b(x)@b( / i@b(x)@b( / UNAUTH: s@b(x)@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c cx -i ix] from UNAUTH: sx  12:00  (zsig
+#     hi>'
+#     expected: 'Zephyr [-c c@b(x)@b( -i i@b(x)@b(] from UNAUTH: s@b(x)@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from sx'
+#     expected: 'PING from s@b(x)@b('
+
+#   Failed test 'login, hostile sender and host: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for sx (hx tty 12:00'
+#     expected: 'LOGIN for s@b(x)@b( (h@b(x)@b( tty) 12:00'
+
+#   Failed test 'class message, hostile fields: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'cx)y / ixy / sx)y} {rxy} [oxy]  12:00  (zsig
+#     hi'
+#     expected: 'cx)@b(y / ix)@b(y / sx)@b(y {rx)@b(y} [ox)@b(y]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to rx)y  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr sent to rx)@b(y  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from sx)y  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr from sx)@b(y  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c cx)y -i ixy] from alice  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr [-c cx)@b(y -i ix)@b(y] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'cx)y / ixy / UNAUTH: sx)y}  12:00  (zsig
+#     hi'
+#     expected: 'cx)@b(y / ix)@b(y / UNAUTH: sx)@b(y  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c cx)y -i ixy] from UNAUTH: sxy  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr [-c cx)@b(y -i ix)@b(y] from UNAUTH: sx)@b(y  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from sxy'
+#     expected: 'PING from sx)@b(y'
+
+#   Failed test 'login, hostile sender and host: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for sxy (hx)y tty 12:00'
+#     expected: 'LOGIN for sx)@b(y (hx)@b(y tty) 12:00'
+
+#   Failed test 'class message, hostile fields: a}b'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'ca}b / ia}b / sab} {ra}b} [oa}b]  12:00  (zsig)
+#     hi'
+#     expected: 'ca}b / ia}b / sa}b {ra}b} [oa}b]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: a}b'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'ca}b / ia}b / UNAUTH: sab}  12:00  (zsig)
+#     hi'
+#     expected: 'ca}b / ia}b / UNAUTH: sa}b  12:00  (zsig)
+#     hi'
+
+#   Failed test 'class message, hostile fields: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 110.
+#          got: 'ca}b]c>d)e / ia}b]c>de / sab]c>de} {ra}b]c>de} [oa}b]c>de]  12:00  (zsig
+#     hi'
+#     expected: 'ca}b]c>d)e@b( / ia}b]c>d)e@b( / sa}b]c>d)e@b( {ra}b]c>d)e@b(} [oa}b]c>d)e@b(]  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal out, hostile recipient: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 114.
+#          got: 'Zephyr sent to ra}b]c>d)e  12:00  (zsig
+#     hi'
+#     expected: 'Zephyr sent to ra}b]c>d)e@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile sender: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 118.
+#          got: 'Zephyr from sa}b]c>d)e  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr from sa}b]c>d)e@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'personal in, hostile class and instance: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 122.
+#          got: 'Zephyr [-c ca}b]c>d)e -i ia}b]c>d)e] from alice  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr [-c ca}b]c>d)e@b( -i ia}b]c>d)e@b(] from alice  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated class message, hostile fields: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 125.
+#          got: 'ca}b]c>d)e / ia}b]c>de / UNAUTH: sab]c>de}  12:00  (zsig
+#     hi'
+#     expected: 'ca}b]c>d)e@b( / ia}b]c>d)e@b( / UNAUTH: sa}b]c>d)e@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'unauthenticated personal, hostile fields: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 129.
+#          got: 'Zephyr [-c ca}b]c>d)e -i ia}b]c>d)e] from UNAUTH: sa}b]c>d)e  12:00  (zsig)
+#     hi'
+#     expected: 'Zephyr [-c ca}b]c>d)e@b( -i ia}b]c>d)e@b(] from UNAUTH: sa}b]c>d)e@b(  12:00  (zsig)
+#     hi'
+
+#   Failed test 'ping, hostile sender: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 135.
+#          got: 'PING from sa}b]c>de'
+#     expected: 'PING from sa}b]c>d)e@b('
+
+#   Failed test 'login, hostile sender and host: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 140.
+#          got: 'LOGIN for sa}b]c>de (ha}b]c>d)e tty 12:00'
+#     expected: 'LOGIN for sa}b]c>d)e@b( (ha}b]c>d)e@b( tty) 12:00'
+
+#   Failed test 'closing brace in sender picks another delimiter'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 148.
+#          got: 'message / personal / @b{a}b}  12:00  (zsig)'
+#     expected: 'message / personal / @b[a}b]  12:00  (zsig)'
+
+#   Failed test '@ in sender is escaped inside the bold'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 151.
+#          got: 'message / personal / @b{@b(x}  12:00  (zsig)'
+#     expected: 'message / personal / @b{@@b(x}  12:00  (zsig)'
+
+#   Failed test 'sender holding all four closers is not bold'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 154.
+#          got: 'message / personal / @b{a}b]c>d)e}  12:00  (zsig)'
+#     expected: 'message / personal / a}b]c>d)e  12:00  (zsig)'
+
+#   Failed test 'the instance cannot start a ztext command'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 157.
+#          got: 'message / @b(x / @b{alice}  12:00  (zsig)'
+#     expected: 'message / @@b(x / @b{alice}  12:00  (zsig)'
+
+#   Failed test 'other protocol, hostile fields: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'nx / rx / sx}  12:00  (fx
+#     hi'
+#     expected: 'n@b(x / r@b(x / s@b(x  12:00  (f@b(x)
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from sx  12:00  (fx
+#     hi>'
+#     expected: 'Irc from s@b(x  12:00  (f@b(x)
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for sx (stx 12:00'
+#     expected: 'LOGIN for s@b(x (st@b(x) 12:00'
+
+#   Failed test 'other protocol, hostile fields: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'nx / rx / sx  12:00  (fx)
+#     hi'
+#     expected: 'n@color(red)x / r@color(red)x / s@color(red)x  12:00  (f@color(red)x)
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from sx  12:00  (fx)
+#     hi'
+#     expected: 'Irc from s@color(red)x  12:00  (f@color(red)x)
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for sx (stx) 12:00'
+#     expected: 'LOGIN for s@color(red)x (st@color(red)x) 12:00'
+
+#   Failed test 'other protocol, hostile fields: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'n / r / s  12:00  (f)
+#     hi'
+#     expected: 'n@bold{ / r@bold{ / s@bold{  12:00  (f@bold{)
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from s  12:00  (f)
+#     hi>'
+#     expected: 'Irc from s@bold{  12:00  (f@bold{)
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for s) (st) 12:00'
+#     expected: 'LOGIN for s@bold{ (st@bold{) 12:00'
+
+#   Failed test 'other protocol, hostile fields: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'n@ / r@ / s@  12:00  (f@)
+#     hi'
+#     expected: 'n@@ / r@@ / s@@  12:00  (f@@)
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from s@  12:00  (f@)
+#     hi'
+#     expected: 'Irc from s@@  12:00  (f@@)
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for s@ (st@) 12:00'
+#     expected: 'LOGIN for s@@ (st@@) 12:00'
+
+#   Failed test 'other protocol, hostile fields: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'nx / rx / sx}  12:00  (fx
+#     hi'
+#     expected: 'n@b(x)@b( / r@b(x)@b( / s@b(x)@b(  12:00  (f@b(x)@b()
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from sx  12:00  (fx
+#     hi>'
+#     expected: 'Irc from s@b(x)@b(  12:00  (f@b(x)@b()
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for sx (stx 12:00'
+#     expected: 'LOGIN for s@b(x)@b( (st@b(x)@b() 12:00'
+
+#   Failed test 'other protocol, hostile fields: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'nx)y / rxy / sx)y}  12:00  (fxy
+#     hi'
+#     expected: 'nx)@b(y / rx)@b(y / sx)@b(y  12:00  (fx)@b(y)
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from sx)y  12:00  (fxy
+#     hi'
+#     expected: 'Irc from sx)@b(y  12:00  (fx)@b(y)
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for sxy (stx)y 12:00'
+#     expected: 'LOGIN for sx)@b(y (stx)@b(y) 12:00'
+
+#   Failed test 'other protocol, hostile fields: a}b'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'na}b / ra}b / sab}  12:00  (fa}b)
+#     hi'
+#     expected: 'na}b / ra}b / sa}b  12:00  (fa}b)
+#     hi'
+
+#   Failed test 'other protocol, hostile fields: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 180.
+#          got: 'na}b]c>d)e / ra}b]c>de / sab]c>de}  12:00  (fa}b]c>de
+#     hi'
+#     expected: 'na}b]c>d)e@b( / ra}b]c>d)e@b( / sa}b]c>d)e@b(  12:00  (fa}b]c>d)e@b()
+#     hi'
+
+#   Failed test 'other protocol personal, hostile fields: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 184.
+#          got: 'Irc from sa}b]c>d)e  12:00  (fa}b]c>d)e)
+#     hi'
+#     expected: 'Irc from sa}b]c>d)e@b(  12:00  (fa}b]c>d)e@b()
+#     hi'
+
+#   Failed test 'other protocol login, hostile sender and status: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 187.
+#          got: 'LOGIN for sa}b]c>de (sta}b]c>d)e 12:00'
+#     expected: 'LOGIN for sa}b]c>d)e@b( (sta}b]c>d)e@b() 12:00'
+
+#   Failed test 'a name with an @ is escaped'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 191.
+#          got: 'net / #room / @b{nick}  12:00  (nick!user@host.example)'
+#     expected: 'net / #room / @b{nick}  12:00  (nick!user@@host.example)'
+
+#   Failed test 'oneline, hostile columns: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< cx         ix       sx        hi'
+#     expected: '< c@b(x         i@b(x       s@b(x        hi'
+
+#   Failed test 'oneline personal out, hostile recipient: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 205.
+#          got: '> zephyr                    rx        hi'
+#     expected: '> zephyr                    r@b(x        hi'
+
+#   Failed test 'oneline logout, hostile sender and host: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      sx        at hx tty'
+#     expected: '< zephyr        LOGOUT      s@b(x        at h@b(x tty'
+
+#   Failed test 'oneline ping, hostile sender: @b(x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 214.
+#          got: '< zephyr        PING        sx        '
+#     expected: '< zephyr        PING        s@b(x        '
+
+#   Failed test 'oneline, hostile columns: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< cx ired s hi'
+#     expected: '< c@color(red)x i@color(red s@color(red) hi'
+
+#   Failed test 'oneline personal out, hostile recipient: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 205.
+#          got: '> zephyr                    r hi'
+#     expected: '> zephyr                    r@color(red) hi'
+
+#   Failed test 'oneline logout, hostile sender and host: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      s at hx tty'
+#     expected: '< zephyr        LOGOUT      s@color(red) at h@color(red)x tty'
+
+#   Failed test 'oneline ping, hostile sender: @color(red)x'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 214.
+#          got: '< zephyr        PING        s '
+#     expected: '< zephyr        PING        s@color(red) '
+
+#   Failed test 'oneline, hostile columns: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< c       i     s      hi'
+#     expected: '< c@bold{       i@bold{     s@bold{      hi'
+
+#   Failed test 'oneline personal out, hostile recipient: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 205.
+#          got: '> zephyr                    r      hi'
+#     expected: '> zephyr                    r@bold{      hi'
+
+#   Failed test 'oneline logout, hostile sender and host: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      s      at h tty'
+#     expected: '< zephyr        LOGOUT      s@bold{      at h@bold{ tty'
+
+#   Failed test 'oneline ping, hostile sender: @bold{'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 214.
+#          got: '< zephyr        PING        s      )'
+#     expected: '< zephyr        PING        s@bold{      '
+
+#   Failed test 'oneline, hostile columns: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< c@           i@         s@          hi'
+#     expected: '< c@@           i@@         s@@          hi'
+
+#   Failed test 'oneline personal out, hostile recipient: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 205.
+#          got: '> zephyr                    r@          hi'
+#     expected: '> zephyr                    r@@          hi'
+
+#   Failed test 'oneline logout, hostile sender and host: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      s@          at h@ tty'
+#     expected: '< zephyr        LOGOUT      s@@          at h@@ tty'
+
+#   Failed test 'oneline ping, hostile sender: @@'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 214.
+#          got: '< zephyr        PING        s@          '
+#     expected: '< zephyr        PING        s@@          '
+
+#   Failed test 'oneline, hostile columns: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< cx     ix   sx    hi'
+#     expected: '< c@b(x)@b(     i@b(x)@b(   s@b(x)@b(    hi'
+
+#   Failed test 'oneline personal out, hostile recipient: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 205.
+#          got: '> zephyr                    rx    hi'
+#     expected: '> zephyr                    r@b(x)@b(    hi'
+
+#   Failed test 'oneline logout, hostile sender and host: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      sx    at hx tty'
+#     expected: '< zephyr        LOGOUT      s@b(x)@b(    at h@b(x)@b( tty'
+
+#   Failed test 'oneline ping, hostile sender: @b(x)@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 214.
+#          got: '< zephyr        PING        sx    >'
+#     expected: '< zephyr        PING        s@b(x)@b(    '
+
+#   Failed test 'oneline, hostile columns: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< cx)y       ixy     sxy      hi'
+#     expected: '< cx)@b(y       ix)@b(y     sx)@b(y      hi'
+
+#   Failed test 'oneline personal out, hostile recipient: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 205.
+#          got: '> zephyr                    rx)y      hi'
+#     expected: '> zephyr                    rx)@b(y      hi'
+
+#   Failed test 'oneline logout, hostile sender and host: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      sx)y      at hxy tty'
+#     expected: '< zephyr        LOGOUT      sx)@b(y      at hx)@b(y tty'
+
+#   Failed test 'oneline ping, hostile sender: x)@b(y'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 214.
+#          got: '< zephyr        PING        sx)y      >'
+#     expected: '< zephyr        PING        sx)@b(y      '
+
+#   Failed test 'oneline, hostile columns: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 201.
+#          got: '< ca}b]c>d)e ia}b]c>de@ sa}b]c>d)e@b hi'
+#     expected: '< ca}b]c>d)e@b( ia}b]c>d)e@ sa}b]c>d)e@b hi'
+
+#   Failed test 'oneline logout, hostile sender and host: a}b]c>d)e@b('
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 209.
+#          got: '< zephyr        LOGOUT      sa}b]c>d)e@b at ha}b]c>d)e tty'
+#     expected: '< zephyr        LOGOUT      sa}b]c>d)e@b at ha}b]c>d)e@b( tty'
+
+#   Failed test 'oneline column stays 11 wide when it is all @'
+#   at ./wt-mt193/t/BarnOwl_Style_Default.t line 219.
+#          got: '< message       @@@@@@ alice        hi'
+#     expected: '< message       @@@@@@@@@@@ alice        hi'
+Can't locate object method "escape_ztext" via package "BarnOwl::Style::Default" at ./wt-mt193/t/BarnOwl_Style_Default.t line 224.
+t/BarnOwl_Style_Default.t ... 
+not ok 3 - class message, hostile fields: @b(x
+not ok 4 - personal out, hostile recipient: @b(x
+not ok 5 - personal in, hostile sender: @b(x
+not ok 6 - personal in, hostile class and instance: @b(x
+not ok 7 - unauthenticated class message, hostile fields: @b(x
+not ok 8 - unauthenticated personal, hostile fields: @b(x
+not ok 9 - ping, hostile sender: @b(x
+not ok 10 - login, hostile sender and host: @b(x
+not ok 11 - class message, hostile fields: @color(red)x
+not ok 12 - personal out, hostile recipient: @color(red)x
+not ok 13 - personal in, hostile sender: @color(red)x
+not ok 14 - personal in, hostile class and instance: @color(red)x
+not ok 15 - unauthenticated class message, hostile fields: @color(red)x
+not ok 16 - unauthenticated personal, hostile fields: @color(red)x
+not ok 17 - ping, hostile sender: @color(red)x
+not ok 18 - login, hostile sender and host: @color(red)x
+not ok 19 - class message, hostile fields: @bold{
+not ok 20 - personal out, hostile recipient: @bold{
+not ok 21 - personal in, hostile sender: @bold{
+not ok 22 - personal in, hostile class and instance: @bold{
+not ok 23 - unauthenticated class message, hostile fields: @bold{
+not ok 24 - unauthenticated personal, hostile fields: @bold{
+not ok 25 - ping, hostile sender: @bold{
+not ok 26 - login, hostile sender and host: @bold{
+not ok 35 - class message, hostile fields: @@
+not ok 36 - personal out, hostile recipient: @@
+not ok 37 - personal in, hostile sender: @@
+not ok 38 - personal in, hostile class and instance: @@
+not ok 39 - unauthenticated class message, hostile fields: @@
+not ok 40 - unauthenticated personal, hostile fields: @@
+not ok 41 - ping, hostile sender: @@
+not ok 42 - login, hostile sender and host: @@
+not ok 43 - class message, hostile fields: @b(x)@b(
+not ok 44 - personal out, hostile recipient: @b(x)@b(
+not ok 45 - personal in, hostile sender: @b(x)@b(
+not ok 46 - personal in, hostile class and instance: @b(x)@b(
+not ok 47 - unauthenticated class message, hostile fields: @b(x)@b(
+not ok 48 - unauthenticated personal, hostile fields: @b(x)@b(
+not ok 49 - ping, hostile sender: @b(x)@b(
+not ok 50 - login, hostile sender and host: @b(x)@b(
+not ok 51 - class message, hostile fields: x)@b(y
+not ok 52 - personal out, hostile recipient: x)@b(y
+not ok 53 - personal in, hostile sender: x)@b(y
+not ok 54 - personal in, hostile class and instance: x)@b(y
+not ok 55 - unauthenticated class message, hostile fields: x)@b(y
+not ok 56 - unauthenticated personal, hostile fields: x)@b(y
+not ok 57 - ping, hostile sender: x)@b(y
+not ok 58 - login, hostile sender and host: x)@b(y
+not ok 59 - class message, hostile fields: a}b
+not ok 63 - unauthenticated class message, hostile fields: a}b
+not ok 75 - class message, hostile fields: a}b]c>d)e@b(
+not ok 76 - personal out, hostile recipient: a}b]c>d)e@b(
+not ok 77 - personal in, hostile sender: a}b]c>d)e@b(
+not ok 78 - personal in, hostile class and instance: a}b]c>d)e@b(
+not ok 79 - unauthenticated class message, hostile fields: a}b]c>d)e@b(
+not ok 80 - unauthenticated personal, hostile fields: a}b]c>d)e@b(
+not ok 81 - ping, hostile sender: a}b]c>d)e@b(
+not ok 82 - login, hostile sender and host: a}b]c>d)e@b(
+not ok 83 - closing brace in sender picks another delimiter
+not ok 84 - @ in sender is escaped inside the bold
+not ok 85 - sender holding all four closers is not bold
+not ok 86 - the instance cannot start a ztext command
+not ok 91 - other protocol, hostile fields: @b(x
+not ok 92 - other protocol personal, hostile fields: @b(x
+not ok 93 - other protocol login, hostile sender and status: @b(x
+not ok 94 - other protocol, hostile fields: @color(red)x
+not ok 95 - other protocol personal, hostile fields: @color(red)x
+not ok 96 - other protocol login, hostile sender and status: @color(red)x
+not ok 97 - other protocol, hostile fields: @bold{
+not ok 98 - other protocol personal, hostile fields: @bold{
+not ok 99 - other protocol login, hostile sender and status: @bold{
+not ok 103 - other protocol, hostile fields: @@
+not ok 104 - other protocol personal, hostile fields: @@
+not ok 105 - other protocol login, hostile sender and status: @@
+not ok 106 - other protocol, hostile fields: @b(x)@b(
+not ok 107 - other protocol personal, hostile fields: @b(x)@b(
+not ok 108 - other protocol login, hostile sender and status: @b(x)@b(
+not ok 109 - other protocol, hostile fields: x)@b(y
+not ok 110 - other protocol personal, hostile fields: x)@b(y
+not ok 111 - other protocol login, hostile sender and status: x)@b(y
+not ok 112 - other protocol, hostile fields: a}b
+not ok 118 - other protocol, hostile fields: a}b]c>d)e@b(
+not ok 119 - other protocol personal, hostile fields: a}b]c>d)e@b(
+not ok 120 - other protocol login, hostile sender and status: a}b]c>d)e@b(
+not ok 121 - a name with an @ is escaped
+not ok 122 - oneline, hostile columns: @b(x
+not ok 123 - oneline personal out, hostile recipient: @b(x
+not ok 124 - oneline logout, hostile sender and host: @b(x
+not ok 125 - oneline ping, hostile sender: @b(x
+not ok 126 - oneline, hostile columns: @color(red)x
+not ok 127 - oneline personal out, hostile recipient: @color(red)x
+not ok 128 - oneline logout, hostile sender and host: @color(red)x
+not ok 129 - oneline ping, hostile sender: @color(red)x
+not ok 130 - oneline, hostile columns: @bold{
+not ok 131 - oneline personal out, hostile recipient: @bold{
+not ok 132 - oneline logout, hostile sender and host: @bold{
+not ok 133 - oneline ping, hostile sender: @bold{
+not ok 138 - oneline, hostile columns: @@
+not ok 139 - oneline personal out, hostile recipient: @@
+not ok 140 - oneline logout, hostile sender and host: @@
+not ok 141 - oneline ping, hostile sender: @@
+not ok 142 - oneline, hostile columns: @b(x)@b(
+not ok 143 - oneline personal out, hostile recipient: @b(x)@b(
+not ok 144 - oneline logout, hostile sender and host: @b(x)@b(
+not ok 145 - oneline ping, hostile sender: @b(x)@b(
+not ok 146 - oneline, hostile columns: x)@b(y
+not ok 147 - oneline personal out, hostile recipient: x)@b(y
+not ok 148 - oneline logout, hostile sender and host: x)@b(y
+not ok 149 - oneline ping, hostile sender: x)@b(y
+not ok 158 - oneline, hostile columns: a}b]c>d)e@b(
+not ok 160 - oneline logout, hostile sender and host: a}b]c>d)e@b(
+not ok 162 - oneline column stays 11 wide when it is all @
+Dubious, test returned 255 (wstat 65280, 0xff00)
+Failed 112/162 subtests 
+t/completion.t .............. ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/BarnOwl_Style_Default.t (Wstat: 65280 (exited 255) Tests: 162 Failed: 112)
+  Failed tests:  3-26, 35-59, 63, 75-86, 91-99, 103-112
+                118-133, 138-149, 158, 160, 162
+  Non-zero exit status: 255
+  Parse errors: No plan found in TAP output
+Files=6, Tests=694,  0 wallclock secs ( 0.03 usr  0.00 sys +  0.37 cusr  0.06 csys =  0.46 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)

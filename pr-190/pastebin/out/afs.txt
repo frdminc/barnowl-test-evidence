@@ -1,0 +1,17 @@
+## after afs-1:
+all
+djbclark
+test-pr190
+## unlog done in test PAG 11:33:22
+## djbclark file after afs-2 (expect only afs-1):
+Class: test-pr190 Instance: afs-1
+afs-1 written with tokens
+## aklog again 11:33:28; waiting 75s for flush-logs-interval=1 timer, no manual :flush-logs
+## djbclark file after timer (expect afs-1 and afs-2):
+Class: test-pr190 Instance: afs-1
+afs-1 written with tokens
+Class: test-pr190 Instance: afs-2
+afs-2 written WITHOUT tokens (should be deferred)
+all
+djbclark
+test-pr190

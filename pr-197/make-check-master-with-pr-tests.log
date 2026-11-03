@@ -1,0 +1,82 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+
+#   Failed test 'DEL, multi line'
+#   at ./wt-mt197/t/style-humanize-del.t line 42.
+#          got: '@b(\x{7f})'
+#     expected: '@b(^?)'
+
+#   Failed test 'DEL inside text, multi line'
+#   at ./wt-mt197/t/style-humanize-del.t line 43.
+#          got: 'a@b(\x{7f})b'
+#     expected: 'a@b(^?)b'
+
+#   Failed test 'two DELs, multi line'
+#   at ./wt-mt197/t/style-humanize-del.t line 44.
+#          got: '@b(\x{7f})@b(\x{7f})'
+#     expected: '@b(^?)@b(^?)'
+
+#   Failed test 'DEL then escape, multi line'
+#   at ./wt-mt197/t/style-humanize-del.t line 45.
+#          got: '@b(\x{7f})@b(^[)[2J'
+#     expected: '@b(^?)@b(^[)[2J'
+
+#   Failed test 'U+00FF then DEL, multi line'
+#   at ./wt-mt197/t/style-humanize-del.t line 50.
+#          got: 'ÿ@b(\x{7f})'
+#     expected: 'ÿ@b(^?)'
+
+#   Failed test 'DEL, one line'
+#   at ./wt-mt197/t/style-humanize-del.t line 42.
+#          got: '@b(\x{7f})'
+#     expected: '@b(^?)'
+
+#   Failed test 'DEL inside text, one line'
+#   at ./wt-mt197/t/style-humanize-del.t line 43.
+#          got: 'a@b(\x{7f})b'
+#     expected: 'a@b(^?)b'
+
+#   Failed test 'two DELs, one line'
+#   at ./wt-mt197/t/style-humanize-del.t line 44.
+#          got: '@b(\x{7f})@b(\x{7f})'
+#     expected: '@b(^?)@b(^?)'
+
+#   Failed test 'DEL then escape, one line'
+#   at ./wt-mt197/t/style-humanize-del.t line 45.
+#          got: '@b(\x{7f})@b(^[)[2J'
+#     expected: '@b(^?)@b(^[)[2J'
+
+#   Failed test 'U+00FF then DEL, one line'
+#   at ./wt-mt197/t/style-humanize-del.t line 50.
+#          got: 'ÿ@b(\x{7f})'
+#     expected: 'ÿ@b(^?)'
+
+#   Failed test 'DEL, colorztext on'
+#   at ./wt-mt197/t/style-humanize-del.t line 69.
+#          got: '@b(@color(cyan)\x{7f})'
+#     expected: '@b(@color(cyan)^?)'
+# Looks like you failed 11 tests of 24.
+t/style-humanize-del.t ...... 
+not ok 1 - DEL, multi line
+not ok 2 - DEL inside text, multi line
+not ok 3 - two DELs, multi line
+not ok 4 - DEL then escape, multi line
+not ok 7 - U+00FF then DEL, multi line
+not ok 12 - DEL, one line
+not ok 13 - DEL inside text, one line
+not ok 14 - two DELs, one line
+not ok 15 - DEL then escape, one line
+not ok 18 - U+00FF then DEL, one line
+not ok 23 - DEL, colorztext on
+Failed 11/24 subtests 
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/style-humanize-del.t    (Wstat: 0 Tests: 24 Failed: 11)
+  Failed tests:  1-4, 7, 12-15, 18, 23
+Files=6, Tests=556,  1 wallclock secs ( 0.04 usr  0.00 sys +  0.38 cusr  0.05 csys =  0.47 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)
