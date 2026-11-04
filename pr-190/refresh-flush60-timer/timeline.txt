@@ -1,0 +1,5 @@
+2026-11-03 18:37:14 EST barnowl started (timer armed at startup)
+2026-11-03 18:37:27 EST injected msg 1
+2026-11-03 18:37:49 EST injected msg 2
+2026-11-03 18:38:12 EST injected msg 3
+2026-11-03 18:38:15 EST restored write permission on zlog/people (no flush-logs issued)

@@ -1,0 +1,18 @@
+Class: message Instance: personal
+Time: Tue Nov  3 18:37:25 2026 Host: h.example.org
+From: t <alice>
+
+flush60 msg 1
+
+Class: message Instance: personal
+Time: Tue Nov  3 18:37:47 2026 Host: h.example.org
+From: t <alice>
+
+flush60 msg 2
+
+Class: message Instance: personal
+Time: Tue Nov  3 18:38:10 2026 Host: h.example.org
+From: t <alice>
+
+flush60 msg 3
+

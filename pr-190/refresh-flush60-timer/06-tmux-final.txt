@@ -1,0 +1,40 @@
+-> OWL ADMIN
+       Unable to load module Facebook:
+       Can't locate Any/Moose.pm in @INC (you may need to install the Any::Moose module) (@INC entries checked: /workspa
+       BEGIN failed--compilation aborted at /workspace/w/wt-flush60/perl/modules/Facebook/lib/Facebook/Graph.pm line 6.
+       Compilation failed in require at /workspace/w/wt-flush60/perl/modules/Facebook/lib/BarnOwl/Module/Facebook/Handle
+       BEGIN failed--compilation aborted at /workspace/w/wt-flush60/perl/modules/Facebook/lib/BarnOwl/Module/Facebook/Ha
+       Compilation failed in require at /workspace/w/wt-flush60/perl/modules/Facebook/lib/BarnOwl/Module/Facebook.pm lin
+       BEGIN failed--compilation aborted at /workspace/w/wt-flush60/perl/modules/Facebook/lib/BarnOwl/Module/Facebook.pm
+       Compilation failed in require at (eval 26) line 1.
+       BEGIN failed--compilation aborted at (eval 26) line 1.
+   OWL ADMIN
+       Unable to load module Twitter:
+       Can't locate Net/Twitter/Lite.pm in @INC (you may need to install the Net::Twitter::Lite module) (@INC entries ch
+       BEGIN failed--compilation aborted at /workspace/w/wt-flush60/perl/modules/Twitter/lib/BarnOwl/Module/Twitter/Hand
+       Compilation failed in require at /workspace/w/wt-flush60/perl/modules/Twitter/lib/BarnOwl/Module/Twitter.pm line
+       BEGIN failed--compilation aborted at /workspace/w/wt-flush60/perl/modules/Twitter/lib/BarnOwl/Module/Twitter.pm l
+       Compilation failed in require at (eval 34) line 1.
+       BEGIN failed--compilation aborted at (eval 34) line 1.
+   OWL ADMIN
+       -----------------------------------------------------------------------
+       Welcome to BarnOwl version 1.10rc1-79-g619951d.
+       To see a quick introduction, type ':show quickstart'.
+       Press 'h' for on-line help.
+
+       BarnOwl is free software. Type ':show license' for more
+       information.                                                     ^ ^
+                                                                        OvO
+       Please report any bugs or suggestions to bug-barnowl@mit.edu    (   )
+       -----------------------------------------------------------------m-m---
+   Zephyr from alice  18:37  (t)
+── (1/7/7)  all ── <more> ──────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+
+
+
+
+
+
