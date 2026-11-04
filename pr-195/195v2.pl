@@ -1,0 +1,2 @@
+sub mkz { my %a=@_; BarnOwl::Message->new(type=>'zephyr', class=>'message', instance=>'personal', opcode=>'', realm=>'EXAMPLE.ORG', zsig=>'test', auth=>'YES', login=>'none', time=>scalar(localtime), unix_time=>time, hostname=>'host.example.org', direction=>'in', private=>0, recipient=>'', %a); }
+BarnOwl::queue_message(mkz(class=>'test-pr195', instance=>"khmer\x{200b}inst", sender=>'alice', body=>"Khmer: \x{1797}\x{17b6}\x{200b}\x{179f}\x{17b6}  Thai: \x{0e20}\x{0e32}\x{200b}\x{0e29}\x{0e32}\nLatin: a\x{200b}b  bidi: x\x{202e}y  tag: t\x{e0041}z"));
