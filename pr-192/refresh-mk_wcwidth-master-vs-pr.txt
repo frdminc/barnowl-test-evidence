@@ -1,0 +1,22 @@
+### wt-0-1f65aee
+A              U+00041 mk_wcwidth=1
+e-acute        U+000E9 mk_wcwidth=1
+CJK 漢        U+06F22 mk_wcwidth=2
+Katakana テ   U+030C6 mk_wcwidth=2
+U+1F600 😀   U+1F600 mk_wcwidth=1
+U+1F44D 👍   U+1F44D mk_wcwidth=1
+U+1F680 🚀   U+1F680 mk_wcwidth=1
+U+1F9D1 🧑   U+1F9D1 mk_wcwidth=1
+U+2615 ☕     U+02615 mk_wcwidth=1
+U+231A ⌚     U+0231A mk_wcwidth=1
+### n-192
+A              U+00041 mk_wcwidth=1
+e-acute        U+000E9 mk_wcwidth=1
+CJK 漢        U+06F22 mk_wcwidth=2
+Katakana テ   U+030C6 mk_wcwidth=2
+U+1F600 😀   U+1F600 mk_wcwidth=2
+U+1F44D 👍   U+1F44D mk_wcwidth=2
+U+1F680 🚀   U+1F680 mk_wcwidth=2
+U+1F9D1 🧑   U+1F9D1 mk_wcwidth=2
+U+2615 ☕     U+02615 mk_wcwidth=2
+U+231A ⌚     U+0231A mk_wcwidth=2

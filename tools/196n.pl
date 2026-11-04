@@ -1,0 +1,2 @@
+sub mkz { my %a=@_; BarnOwl::Message->new(type=>'zephyr', class=>'message', instance=>'personal', opcode=>'', realm=>'EXAMPLE.ORG', zsig=>'test', auth=>'YES', login=>'none', time=>scalar(localtime), unix_time=>time, hostname=>'host.example.org', direction=>'in', private=>0, recipient=>'', %a); }
+BarnOwl::queue_message(mkz(class=>'test-pr190', instance=>"nl\@b(inst)", sender=>"mallory\@{x}\nFAKE LINE: looks like body", body=>'sender has an @-escape and a newline'));

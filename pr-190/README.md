@@ -1,5 +1,48 @@
 # barnowl/barnowl PR #190 (djbclark `master-fixes`): test report
 
+**Status (refresh, 2026-11-03 ~19:30 EST): re-tested at PR head 619951d2. This supersedes the older xterm and flush text below where they differ. Daniel has not reviewed it; nothing posted.**
+
+## Refresh at PR head 619951d2 (6 commits on 1f65aee2)
+Method: same as before. Fresh detached worktrees of the fork heads under `/workspace/w/n-*`, `autoreconf -fi && ./configure --with-zephyr && make && make check`, BarnOwl run with `-n` in a private `tmux -L pr190test` socket, scratch HOME under /tmp, 100x30 pane, messages faked with `BarnOwl::queue_message`. No Zephyr server, no real subscriptions, no Daniel sessions. Screens rendered from `tmux capture-pane -e` with `tools/shot2.py` (pyte+PIL; same as `shot.py` plus CJK glyphs from Noto Sans CJK and emoji from Noto Color Emoji, and a red line at the 100-column edge). Cell widths in the renders come from tmux/pyte, not from a real terminal emulator. Cursor highlighted in yellow. Before = master 1f65aee2.
+
+`make check` at 619951d2: Files=5, Tests=532, PASS (`refresh-make-check-pr-619951d2.log`).
+
+### Commit 3 d074b1c9: word motion
+The line `alpha beta gamma delta` was typed, then Ctrl-A, then the raw sequences Alt-Right `ESC[1;3C`, Ctrl-Right `ESC[1;5C`, Alt-Left `ESC[1;3D`, Ctrl-Left `ESC[1;5D` were sent with `tmux send-keys -l`. Cursor column after each step (`refresh-03-word-motion-cursor-x.txt`):
+
+| Where | TERM | master 1f65aee2 | PR 619951d2 |
+|---|---|---|---|
+| command line (text starts at col 9) | xterm-256color | 9 9 9 9 9 (no effect) | 9 14 19 15 9 |
+| command line | screen | 9 9 9 14 19 (Right does nothing, Left moves forward) | 9 14 19 15 9 |
+| editwin (`BarnOwl::start_edit_win`) | xterm-256color | 0 0 0 0 0 (no effect) | 0 5 10 6 0 |
+| editwin | screen | 0 0 0 5 10 | 0 5 10 6 0 |
+
+PR: Right goes to the end of the next word and Left back to the start of the word, under both TERMs and in both places. `infocmp -x xterm-256color` on the box does define kRIT3/kRIT5/kLFT3/kLFT5 as `\E[1;3C` etc. Only synthetic key sequences through tmux were tested here. Real-terminal checks: see below.
+
+![refresh-03-word-motion-cmd-TERM-xterm-256color-master-1f65aee2.gif](refresh-03-word-motion-cmd-TERM-xterm-256color-master-1f65aee2.gif)
+![refresh-03-word-motion-cmd-TERM-xterm-256color-pr-619951d2.gif](refresh-03-word-motion-cmd-TERM-xterm-256color-pr-619951d2.gif)
+![refresh-03-word-motion-edit-TERM-xterm-256color-master-1f65aee2.gif](refresh-03-word-motion-edit-TERM-xterm-256color-master-1f65aee2.gif)
+![refresh-03-word-motion-edit-TERM-xterm-256color-pr-619951d2.gif](refresh-03-word-motion-edit-TERM-xterm-256color-pr-619951d2.gif)
+![refresh-03-word-motion-cmd-TERM-screen-master-1f65aee2.gif](refresh-03-word-motion-cmd-TERM-screen-master-1f65aee2.gif)
+![refresh-03-word-motion-cmd-TERM-screen-pr-619951d2.gif](refresh-03-word-motion-cmd-TERM-screen-pr-619951d2.gif)
+![refresh-03-word-motion-edit-TERM-screen-master-1f65aee2.gif](refresh-03-word-motion-edit-TERM-screen-master-1f65aee2.gif)
+![refresh-03-word-motion-edit-TERM-screen-pr-619951d2.gif](refresh-03-word-motion-edit-TERM-screen-pr-619951d2.gif)
+
+Per-step PNGs: `refresh-03-word-motion-*-step0..4.png`.
+
+### Commit 5 8acfaa39: `:show variable flush-logs-interval`
+master: Current -1, Default -1. PR: **Current 60, Default 60**.
+
+![refresh-05-flush-logs-interval-master-1f65aee2.png](refresh-05-flush-logs-interval-master-1f65aee2.png)
+![refresh-05-flush-logs-interval-pr-619951d2.png](refresh-05-flush-logs-interval-pr-619951d2.png)
+
+### Not tested / human-only
+- The 60-minute default flush timer was not waited out in this refresh. A separate run is in `/workspace/flush60-evidence/` on the test box (not published here); at the time of writing it had not produced a result.
+- Terminal.app: width pass verified by a screenshot from Daniel's Mac. iTerm2 and Ghostty: not checked.
+- Natural Kerberos/AFS token expiry (as opposed to `unlog`) and a real multi-user CC'd Zephyr: NOT tested; Daniel accepted these as unverified.
+
+## Earlier evidence (2026-11-03 afternoon, older PR heads)
+
 **Status: evidence collected. Daniel has not reviewed it yet. Nothing has been posted to GitHub.**
 
 Base is 1f65aee, the PR's merge-base. Each of the 6 commits was built cumulatively in its own worktree (`wt-N-<sha>`) with

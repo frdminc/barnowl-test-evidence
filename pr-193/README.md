@@ -1,5 +1,7 @@
 # PR #193: Escape @ in header fields; safe bold delimiter
 
+**Refresh at PR head 4fbe72b6 (2026-11-03 ~19:30 EST):** make check Files=6, Tests=701, PASS (`refresh-make-check-pr-4fbe72b6.log`). Live before/after at this head, with the dependent PR and the integration build, is in [../pr-196](../pr-196/README.md).
+
 **Verdict: PASS.** Not reviewed by Daniel; nothing posted.
 
 The branch is a single commit on master 1f65aee. It was built and checked in `wt-pr193`. `wt-mt193` is master with only the PR's test files checked out.

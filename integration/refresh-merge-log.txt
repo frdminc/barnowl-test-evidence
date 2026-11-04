@@ -1,0 +1,61 @@
+integ = 1f65aee2 + fork branches merged in this order (git merge --no-edit), 2026-11-03 19:18 EST:
+  master-fixes 619951d2
+  fix-wordwrap-columns 4fc22cd1
+  fix-header-escaping 4fbe72b6
+  feature-wrap-long-lines c4933392
+  fix-humanize-invisible b530262f
+  fix-header-newline b4ac78f5
+  fix-humanize-del cf875d27
+  fix-basic-style-base 23f0324a
+  fix-boldify-closers cd329953
+  lazy-par 114413f4
+OK master-fixes
+OK fix-wordwrap-columns
+OK fix-header-escaping
+OK feature-wrap-long-lines
+OK fix-humanize-invisible
+OK fix-header-newline
+OK fix-humanize-del
+OK fix-basic-style-base
+OK fix-boldify-closers
+OK lazy-par
+
+integ HEAD d5632bab
+*   d5632ba Merge remote-tracking branch 'fork/lazy-par' into integ2
+|\  
+| * 114413f Load PAR only when a .par module is found
+*   a4b9bf0 Merge remote-tracking branch 'fork/fix-boldify-closers' into integ2
+|\  
+| * cd32995 Fix boldify when the text contains all four closers
+*   5f67178 Merge remote-tracking branch 'fork/fix-basic-style-base' into integ2
+|\  
+| * 23f0324 Make the basic style inherit from the default style
+*   509e816 Merge remote-tracking branch 'fork/fix-humanize-del' into integ2
+|\  
+| * cf875d2 Show DEL as ^? in humanize
+* |   c6471c1 Merge remote-tracking branch 'fork/fix-header-newline' into integ2
+|\ \  
+| * | b4ac78f Show newlines in message header fields
+* | |   eeedb28 Merge remote-tracking branch 'fork/fix-humanize-invisible' into integ2
+|\ \ \  
+| | |/  
+| |/|   
+| * | b530262 Make bidi, tag and zero-width space characters visible in humanize
+|  /  
+* |   e872b3b Merge remote-tracking branch 'fork/feature-wrap-long-lines' into integ2
+|\ \  
+| * | c493339 Wrap over-wide message lines in the default style (wrap_long_lines)
+|  /  
+* | 9ee6297 Merge remote-tracking branch 'fork/fix-header-escaping' into integ2
+|\| 
+| * 4fbe72b Escape @ in zephyr header fields and pick a safe bold delimiter
+*   d100fe1 Merge remote-tracking branch 'fork/fix-wordwrap-columns' into integ2
+|\  
+| * 4fc22cd Update wcwidth wide ranges for Unicode 9+ emoji
+| * 85c2011 Make owl_text_wordwrap count display columns, not bytes
+* 619951d Zephyr: log incoming personal zephyrs to the "all" file, as 1.10 did
+* 8acfaa3 logging: register the logging variables before ~/.barnowlconf, and start the flush timer
+* 2c05e13 logging: write each log file once; compat_casefold survives invalid UTF-8
+* d074b1c keys: Alt/Ctrl-Right moves forward, Alt/Ctrl-Left backward; drop the alist binding
+* 5bdec6b zephyr_zwrite: keep the message given with -m
+* bfe5f8e logging: do not replace log_context in the logger thread

@@ -1,0 +1,27 @@
+t/00-core-tests.t ........... ok
+t/BarnOwl_Message_Zephyr.t .. ok
+t/BarnOwl_Style_Default.t ... ok
+t/BarnOwl_Style_Humanize.t .. ok
+t/completion.t .............. ok
+t/moduleloader.t ............ ok
+t/reflow.t .................. ok
+t/style-basic.t ............. ok
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+Wide character in print at /usr/share/perl/5.40/Test2/Formatter/TAP.pm line 156.
+t/style-boldify.t ........... ok
+t/style-header-newline.t .... ok
+t/style-humanize-del.t ...... ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+All tests successful.
+Files=13, Tests=1798,  4 wallclock secs ( 0.06 usr  0.03 sys +  3.74 cusr  0.19 csys =  4.02 CPU)
+Result: PASS
+PASS runtests.sh (exit status: 0)

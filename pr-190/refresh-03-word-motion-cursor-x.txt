@@ -1,0 +1,8 @@
+03-word-motion-cmd-TERM-xterm-256color-master-1f65aee2 cursor_x: 9 9 9 9 9
+03-word-motion-cmd-TERM-xterm-256color-pr-619951d2 cursor_x: 9 14 19 15 9
+03-word-motion-edit-TERM-xterm-256color-master-1f65aee2 cursor_x: 0 0 0 0 0
+03-word-motion-edit-TERM-xterm-256color-pr-619951d2 cursor_x: 0 5 10 6 0
+03-word-motion-cmd-TERM-screen-master-1f65aee2 cursor_x: 9 9 9 14 19
+03-word-motion-cmd-TERM-screen-pr-619951d2 cursor_x: 9 14 19 15 9
+03-word-motion-edit-TERM-screen-master-1f65aee2 cursor_x: 0 0 0 5 10
+03-word-motion-edit-TERM-screen-pr-619951d2 cursor_x: 0 5 10 6 0

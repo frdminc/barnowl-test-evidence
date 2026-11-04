@@ -1,0 +1,23 @@
+# *** WARNING: 8 failures total
+t/00-core-tests.t ........... 
+not ok 14 wordwrap 4 (fits in columns, not in bytes)	(tester.c:175)
+not ok 15 wordwrap 5 (UTF-8 wraps by columns)	(tester.c:178)
+not ok 16 wordwrap 6 (wide chars fit in columns, not in bytes)	(tester.c:181)
+not ok 23 mk_wcwidth emoji U+1F600	(tester.c:203)
+not ok 24 mk_wcwidth emoji U+1F389	(tester.c:204)
+not ok 25 mk_wcwidth emoji U+231A	(tester.c:205)
+not ok 26 mk_wcwidth emoji U+1FA90	(tester.c:206)
+not ok 28 wordwrap 14 (22 emoji pairs wrap at 100 cols)	(tester.c:210)
+Failed 8/314 subtests 
+t/BarnOwl_Message_Zephyr.t .. ok
+t/completion.t .............. ok
+t/unicode.t ................. ok
+t/variable.t ................ ok
+
+Test Summary Report
+-------------------
+t/00-core-tests.t         (Wstat: 0 Tests: 314 Failed: 8)
+  Failed tests:  14-16, 23-26, 28
+Files=5, Tests=550,  1 wallclock secs ( 0.03 usr  0.00 sys +  0.32 cusr  0.09 csys =  0.44 CPU)
+Result: FAIL
+FAIL runtests.sh (exit status: 1)
