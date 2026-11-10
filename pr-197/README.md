@@ -2,6 +2,16 @@
 
 **Verdict (refresh at PR head cf875d27, rebased on #195 b530262f): PASS. The older #195 clash note below is obsolete.** Daniel has not reviewed it; nothing posted.
 
+## Refresh v3 at current PR head 4529f34 (on #195 390b265), 2026-11-10
+Same method as below (`tools/live2.sh`, `tools/197n.pl`, `tools/shot2.py`), run in a private tmux socket with a scratch HOME. Builds: `fix-humanize-del-v3` worktree at 4529f34 and the integration branch `integ-v3` d9f33ca (all 10 current PR heads); `make check` 900/900 and 1844/1844.
+- Default style, #197 4529f34 and integ-v3: instance `del^?inst`, body `DEL: a^?b`, zero-width `\x{200b}`, bidi `\x{202e}`. Same as the cf875d27 result, so the #195 rework (390b265) did not change #197's behaviour.
+- Oneline (`:view -s oneline`): `?` for all three, as on every build.
+
+![refresh-v3-live-pr197-4529f34-default.png](refresh-v3-live-pr197-4529f34-default.png)
+![refresh-v3-live-integ-d9f33ca-default.png](refresh-v3-live-integ-d9f33ca-default.png)
+![refresh-v3-live-pr197-4529f34-1.png](refresh-v3-live-pr197-4529f34-1.png)
+![refresh-v3-live-integ-d9f33ca-1.png](refresh-v3-live-integ-d9f33ca-1.png)
+
 ## Refresh at PR head cf875d27 (on top of #195 b530262f)
 Method: same as before. Fresh detached worktrees of the fork heads under `/workspace/w/n-*`, `autoreconf -fi && ./configure --with-zephyr && make && make check`, BarnOwl run with `-n` in a private `tmux -L pr190test` socket, scratch HOME under /tmp, 100x30 pane, messages faked with `BarnOwl::queue_message`. No Zephyr server, no real subscriptions, no Daniel sessions. Screens rendered from `tmux capture-pane -e` with `tools/shot2.py` (pyte+PIL; same as `shot.py` plus CJK glyphs from Noto Sans CJK and emoji from Noto Color Emoji, and a red line at the 100-column edge). Cell widths in the renders come from tmux/pyte, not from a real terminal emulator. Cursor highlighted in yellow. Before = master 1f65aee2.
 

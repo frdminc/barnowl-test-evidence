@@ -2,6 +2,13 @@
 
 **Verdict (refresh at PR head b4ac78f5, rebased on #193 4fbe72b6): PASS. The older conflict note below is obsolete.** Daniel has not reviewed it; nothing posted.
 
+## Refresh v3 at current PR head 3cc8b50 (on #193 4fbe72b), 2026-11-10
+Same method (`tools/live2.sh`, `tools/196n.pl`, `tools/shot2.py`), private tmux socket, scratch HOME. Builds: `fix-header-newline-v3` at 3cc8b50 and `integ-v3` d9f33ca; `make check` 929/929 and 1844/1844.
+- Default style, #196 and integ-v3: `nl@b(inst) / mallory@{x}^JFAKE LINE: looks like body` on one header line; both @-escaping and ^J apply. Same as b4ac78f5 (the head change was test-only).
+
+![refresh-v3-live-pr196-3cc8b50-default.png](refresh-v3-live-pr196-3cc8b50-default.png)
+![refresh-v3-live-integ-d9f33ca-default.png](refresh-v3-live-integ-d9f33ca-default.png)
+
 ## Refresh at PR head b4ac78f5 (on top of #193 4fbe72b6)
 Method: same as before. Fresh detached worktrees of the fork heads under `/workspace/w/n-*`, `autoreconf -fi && ./configure --with-zephyr && make && make check`, BarnOwl run with `-n` in a private `tmux -L pr190test` socket, scratch HOME under /tmp, 100x30 pane, messages faked with `BarnOwl::queue_message`. No Zephyr server, no real subscriptions, no Daniel sessions. Screens rendered from `tmux capture-pane -e` with `tools/shot2.py` (pyte+PIL; same as `shot.py` plus CJK glyphs from Noto Sans CJK and emoji from Noto Color Emoji, and a red line at the 100-column edge). Cell widths in the renders come from tmux/pyte, not from a real terminal emulator. Cursor highlighted in yellow. Before = master 1f65aee2.
 
