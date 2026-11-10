@@ -4,20 +4,23 @@ Evidence produced against barnowl/barnowl master 1f65aee. Tests ran on a Debian 
 
 **Refreshed 2026-11-03 ~19:30 EST against the force-pushed PR heads** (files named `refresh-*` in each folder; older files are from the earlier heads and are kept for history). Daniel has not reviewed this evidence yet; nothing was posted by the test runs.
 
+**Re-checked 2026-11-10 against the current PR heads** (after the 2026-11-04 ~04:17 EST force-push of #195-#200). `make check` logs at the exact current heads are the `refresh-v3-*` files; they were run on 2026-11-04 but not published until now. #196, #198, #199 and #200 changed only in test files since their screenshots. #195 and #197 changed code (`perl/lib/BarnOwl/Style/Default.pm`): #195 has a live before/after at the new head (`pr-195/v2-*`), #197's live DEL screenshots are still from cf875d27. Daniel has not reviewed this evidence yet.
+
 | PR | Head tested | Verdict | Report |
 |---|---|---|---|
 | [#190](https://github.com/barnowl/barnowl/pull/190) | 619951d2 | PASS: `make check` 532/532. Alt/Ctrl-Right/Left word motion correct under TERM=xterm-256color and TERM=screen, command line and editwin (master: no effect under xterm-256color, reversed under screen). `:show variable flush-logs-interval` Current 60 / Default 60 (master -1/-1). 60-minute timer not waited out. | [pr-190](pr-190/README.md) |
 | [#192](https://github.com/barnowl/barnowl/pull/192) | 4fc22cd1 | PASS: 550/550. master with the PR's tester.c fails 8. Emoji now width 2; accents, CJK and the emoji tested fill a 100-col pane without overflow | [pr-192](pr-192/README.md) |
 | [#193](https://github.com/barnowl/barnowl/pull/193) | 4fbe72b6 | PASS: 701/701 at this head; live shown in pr-196 refresh | [pr-193](pr-193/README.md) |
 | [#194](https://github.com/barnowl/barnowl/pull/194) | c4933392 | PASS (earlier evidence; head unchanged; in integration build) | [pr-194](pr-194/README.md) |
-| [#195](https://github.com/barnowl/barnowl/pull/195) | b530262f | PASS: 856/856 at this head; live shown in pr-197 refresh | [pr-195](pr-195/README.md) |
-| [#196](https://github.com/barnowl/barnowl/pull/196) | b4ac78f5 (on #193) | PASS: 913/913. ^J and @-escaping both apply | [pr-196](pr-196/README.md) |
-| [#197](https://github.com/barnowl/barnowl/pull/197) | cf875d27 (on #195) | PASS: 880/880 incl. #195 test 302 expecting ^? | [pr-197](pr-197/README.md) |
-| [#198](https://github.com/barnowl/barnowl/pull/198) | 23f0324a | PASS (earlier evidence; in integration build) | [pr-198](pr-198/README.md) |
-| [#199](https://github.com/barnowl/barnowl/pull/199) | cd329953 | PASS (earlier evidence; in integration build) | [pr-199](pr-199/README.md) |
-| [#200](https://github.com/barnowl/barnowl/pull/200) | 114413f4 | PASS (earlier evidence; in integration build) | [pr-200](pr-200/README.md) |
+| [#195](https://github.com/barnowl/barnowl/pull/195) | 390b265d | PASS: `make check` 876/876 at this head (`refresh-v3-make-check-pr-390b265.log`, 2026-11-04 04:17 EST); live ZWSP before/after at this head in pr-195 `v2-*` | [pr-195](pr-195/README.md) |
+| [#196](https://github.com/barnowl/barnowl/pull/196) | 3cc8b50 (on #193) | PASS: `make check` 929/929 at this head (`refresh-v3-make-check-pr-3cc8b50.log`). Change since b4ac78f5 is test-only (`t/style-header-newline.t`), so the b4ac78f5 screenshots still apply | [pr-196](pr-196/README.md) |
+| [#197](https://github.com/barnowl/barnowl/pull/197) | 4529f34 (on #195 390b265) | PASS: `make check` 900/900 at this head (`refresh-v3-make-check-pr-4529f34.log`). **Live screenshots are from cf875d27**, whose #195 base code differs from 390b265; DEL live check not re-run at this head | [pr-197](pr-197/README.md) |
+| [#198](https://github.com/barnowl/barnowl/pull/198) | 7c7cf9a | PASS: `make check` 550/550 at this head (`refresh-v3-make-check-pr-7c7cf9a.log`). Change since 23f0324a is test-only (`t/style-basic.t`); screenshots still apply | [pr-198](pr-198/README.md) |
+| [#199](https://github.com/barnowl/barnowl/pull/199) | 3ea1f4a | PASS: `make check` 900/900 at this head (`refresh-v3-make-check-pr-3ea1f4a.log`). Change since cd329953 is test-only (`t/style-boldify.t`); screenshots still apply | [pr-199](pr-199/README.md) |
+| [#200](https://github.com/barnowl/barnowl/pull/200) | 9a0ee4c | PASS: `make check` 543/543 at this head (`refresh-v3-make-check-pr-9a0ee4c.log`). Change since 114413f4 is test-only (`t/moduleloader.t`); screenshots still apply | [pr-200](pr-200/README.md) |
 
 ## Integration branch (1f65aee2 + all 10 PR heads)
+- Current heads (2026-11-04 force-push): `integ-v3` d9f33ca contains all 10 current PR heads (checked with `git merge-base --is-ancestor`), `make check` Files=13, Tests=1844, PASS (`integration/refresh-v3-make-check-integ-d9f33ca.log`, merge order in `integration/refresh-v3-merge-log.txt`). The integration screenshots in pr-196/pr-197 are from the older integration build.
 - Re-done in this refresh: a fresh branch from 1f65aee2, merging the 10 fork branches with `git merge --no-edit`. All 10 merged with no conflicts (`integration/refresh-merge-log.txt`).
 - `make check` on it: Files=13, Tests=1798, Result: PASS, 0 `not ok` (`integration/refresh-make-check-integ.log`). The same build was used for the integ screenshots in pr-196 and pr-197.
 - The older `make-check-integ.log`, `pairwise-196.txt` and `pr196-conflict.diff` are from the earlier heads and are obsolete.

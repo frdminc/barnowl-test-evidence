@@ -1,0 +1,9 @@
+d9f33ca Merge branch 'fix-humanize-del-v3' into integ-v3
+13f9b1c Merge branch 'fix-header-newline-v3' into integ-v3
+548c3ad Merge branches 'lazy-par-v3', 'fix-basic-style-base-v3' and 'fix-boldify-closers-v3', remote-tracking branches 'fork/master-fixes', 'fork/fix-wordwrap-columns' and 'fork/feature-wrap-long-lines' into integ-v3
+619951d Zephyr: log incoming personal zephyrs to the "all" file, as 1.10 did
+8acfaa3 logging: register the logging variables before ~/.barnowlconf, and start the flush timer
+2c05e13 logging: write each log file once; compat_casefold survives invalid UTF-8
+d074b1c keys: Alt/Ctrl-Right moves forward, Alt/Ctrl-Left backward; drop the alist binding
+5bdec6b zephyr_zwrite: keep the message given with -m
+bfe5f8e logging: do not replace log_context in the logger thread
